@@ -1,0 +1,17 @@
+# Large raw/extracted app files (kept local)
+Candle.apks
+extracted/
+hbctool_test/
+
+# Derived full disassembly exceeds GitHub's file-size limit and is regenerated locally
+work/decompiled.js
+work/decompile.err
+work/decompile.patched.err
+
+# Work binaries; patched artifacts are attached to GitHub Releases instead
+work/index.android.bundle.patched
+work/classes2.patched.dex
+
+# Patched binaries (release assets only)
+patched/*.apk
+patched/*.idsig

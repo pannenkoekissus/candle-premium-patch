@@ -1,0 +1,2490 @@
+ %{count} Serien-Freezes haben die verpassten Tage gerettet. Du bist wieder auf Kurs.
+ %{count} Streak Freezes saved the days you missed. You're back on track.
+ A Streak Freeze saved yesterday. You're back on track.
+ Ein Serien-Freeze hat den gestrigen Tag gerettet. Du bist wieder auf Kurs.
+ events due to storage limit
+ exceeded limit of 200]
+ listeners added. Use emitter.setMaxListeners() to increase limit
+ to baggage header due to exceeding baggage size limits.
+#jsHeapSizeLimit
+%{amount} Sparks
+%{amount} Sparks earned
+%{amount} Sparks erhalten
+%{amount} Sparks gagnés
+%{amount} Sparks ganhos
+%{amount} Sparks guadagnati
+%{balance} Sparks
+%{count} Paare sind dabei. Premium ist für dich und deinen Partner bis zum %{date} gratis.
+%{count} Serien-Freeze wurden verwendet, aber deine %{streakCount}-Tage-Serie ist trotzdem beendet. Diese Wiederherstellung geht auf uns.
+%{count} Serien-Freezes haben deine %{streakCount}-Tage-Serie geschützt, während du weg warst.
+%{count} Serien-Freezes wurden verwendet, aber deine %{streakCount}-Tage-Serie ist trotzdem beendet. Stelle sie für die Hälfte der üblichen Sparks wieder her.
+%{count} Sparks
+%{count} Streak Freezes protected your %{streakCount} day streak while you were away.
+%{count} Streak Freezes protected your %{streakCount}-day streak while you were away.
+%{count} Streak Freezes were used, but your %{streakCount} day streak still ended. Restore it for half the usual Sparks.
+%{count} Streak Freezes were used, but your %{streakCount} day streak still ended. This restore is on us.
+%{count} casais entraram. O Premium é grátis para você e seu par até %{date}.
+%{count} congelamentos de sequência foram usados, mas sua sequência de %{streakCount} dias terminou mesmo assim. Restaure-a pela metade dos Sparks.
+%{count} couples joined. Premium is free for you and your partner until %{date}.
+%{count} couples ont rejoint Candle grâce à vous. Premium est offert à vous et à votre partenaire jusqu'au %{date}.
+%{count} free month earned.
+%{count} free months earned.
+%{count} freezes left. Complete today to grow your streak.
+%{count} gels de série ont été utilisés, mais votre série de %{streakCount} jours s'est tout de même terminée. Restaurez-la pour moitié moins de Sparks.
+%{count} month free
+%{count} months free
+%{count} more couple for your free year.
+%{count} more couples for your free year.
+%{count} sparks
+%{count}組招待で、Candle Premiumが1年間無料！
+%{count}쌍을 초대하고 Candle Premium 1년 무료로 받으세요!
+%{date} 前，你和伴侣都可使用 Premium。
+%{value}+ couples
+' does not exist/quota limited.
++%{sparks}
+./bucketed-rate-limiter
+./sparks-shop.tsx
+.dailyComplete
+.dailyCompleteDetail
+.everyCoupleGetsAMonthAndSparks
+.generationsLeftPlural
+.generationsLeftSingular
+.generationsLeftZeroPremium
+.getMoreWithPremium
+.getPremium
+.getSparks
+.playWithSparks
+.premium.subtitle
+.premium.title
+.premiumAction
+.premiumDescription
+.premiumTitle
+.premiumWelcome
+.premiumWelcomeDetail
+.refreshLimitUpgrade
+.sparkAction
+.sparkGenerationAction
+.sparkGenerationMessageFree
+.sparkGenerationMessagePremium
+.sparkGenerationReset
+.sparkGenerationTitle
+.sparkPrompt
+.sparkTitle
+.sparks
+.sparksAccessibilityLabel
+.startDailyChallenge
+.stepSparks
+.tryFree
+.unlockAllWithPremium
+.upgradeButton
+/(tabs)/(decks)?showDailyChallenge=true
+/sparks-shop
+0 generations left this week. {{time}} until your next refresh.
+1 Jahr Premium
+1 an de Premium
+1 anno di Premium
+1 ano de Premium
+1 año de Premium
+1 freeze left. Complete today to grow your streak.
+1 month free
+1 year of Premium
+1 год Premium
+1 年 Premium
+100 Sparks
+3 Serien-Freezes
+3 Streak Freezes
+7 days free
+<div class="rcb-upgrade-refund svelte-r306bb"><!></div>
+<div class="rcb-upgrade-section svelte-hmx3uo"><div class="rcb-upgrade-section-label svelte-hmx3uo"><!></div> <!></div>
+<p class="svelte-17914yi"><strong>Free Trial:</strong> </p>
+?anon_0_getFreeDiskStorageAsync
+?anon_0_holdIfFree
+?anon_0_loadDailyPhotoWidgetData
+?anon_0_pairOrGenerationChanged
+?anon_0_refreshDailyReminderNotification
+?anon_0_scheduleDailyReminderNotification
+?anon_0_sendRateLimitedNotificationToPartner
+?anon_0_updateDailyPhotoWidgetAndroid
+A %{count} coppie, ricevi un anno di Premium.
+A Streak Freeze protected your %{streakCount} day streak yesterday.
+A Streak Freeze protected your %{streakCount}-day streak yesterday.
+A free gift for you two. %{partner} will see it too.
+A free month of Candle Premium for you and your partner.
+A pesquisa está limitada às notas baixadas.
+A refunded purchase removed %{amount} Sparks. Because some Sparks had already been used, your current balance is %{balance}.
+A tua compra ainda está a ser confirmada. Os Sparks aparecerão automaticamente, aguarda alguns instantes.
+A year of Premium,
+Abonnement upgraden
+About Sparks
+Abre as definições de subscrições da App Store ou do Google Play para gerir o Premium.
+Abre los ajustes de suscripciones de App Store o Google Play para gestionar Premium.
+Abre uma confirmação onde podes escolher quantos Sparks enviar.
+Abre una confirmación donde puedes elegir cuántos Sparks enviar.
+Acabou de oferecer um mês grátis de Candle Premium!
+Acces Premium până la %{date}
+Acces nelimitat la numărătoare inverse
+Acceso Premium hasta el %{date}
+Accesso Premium fino al %{date}
+Accès Premium jusqu’au %{date}
+Această achiziție adaugă %{amount} Sparks și îți va restabili soldul la 0.
+Această achiziție adaugă %{amount} Sparks. Soldul tău se va schimba de la %{currentBalance} la %{resultingBalance}.
+Acerca de Sparks
+Acesso Premium até %{date}
+Acest pachet de Sparks nu este încă disponibil.
+Achiziția ta este încă în curs de confirmare. Sparks vor apărea automat, așteaptă câteva momente.
+Acquistali con i tuoi Sparks per proteggere la serie che condividete.
+Acum aveți Candle Premium!
+Added art.memory.free attribute
+Added art.memory.free_until_gc attribute
+Added art.memory.free_until_oome attribute
+Added aws.dynamodb.limit attribute
+Added cloudflare.r2.request.delimiter attribute
+Added cloudflare.workflow.retries.limit attribute
+Added device.external_free_storage attribute
+Added device.free_memory attribute
+Added device.free_storage attribute
+Ai atins limita de reîmprospătare a ideilor de întâlniri pentru această săptămână! Te rugăm să aștepți %{time} pentru a reîmprospăta din nou.
+Ai atins limita săptămânală de generări de idei pentru întâlniri.
+Ai atins limita săptămânală de generări de idei pentru întâlniri. Fă upgrade la Premium pentru mai multe generări pe săptămână.
+Ai creat prima conexiune! Iată %{amount} Sparks pentru început.
+Ai câștigat %{amount} Sparks
+Ai câștigat %{amount} Sparks!
+Ai deja Premium
+Ai folosit cele trei generări incluse. Generează încă un set cu Sparks.
+Ai primit {Amount} Sparks! ✨
+Ai răspuns la %{answeredTodayByUser} din %{dailyQuestionLimit} întrebări astăzi.
+Ai terminat testul! Iată %{amount} Sparks pentru a sărbători.
+Ajustare pentru rambursarea Sparks
+Ajuste de reembolso de Sparks
+Ajuste por reembolso de Sparks
+Ajustement de remboursement des Sparks
+Aktualisierungslimit erreicht!
+Alege câte Sparks vrei să trimiți.
+Alguien usó tu invitación, ¡ahora también tiene Premium!
+Alguém usou seu convite e agora também tem Premium
+Alle Decks mit Premium freischalten
+Alle Spiele mit Premium freischalten
+Alt cuplu ți-a trimis o lună gratuită de Candle Premium
+Am vrut doar să încerc Premium
+Amazing! You completed today's daily questions together for your %{nextStreak} streak!
+Android Daily Photo Widget Added
+Anfragelimit
+Another couple sent you a free month of Candle Premium
+Answer the daily question
+ApplePayFreeTrial
+Apre una conferma in cui puoi scegliere quanti Sparks inviare.
+Apri le impostazioni degli abbonamenti su App Store o Google Play per gestire Premium.
+Aproveite 2x as perguntas diárias com o Candle Premium!
+As funcionalidades Premium não me pareceram úteis
+Assine o Premium para ter três gerações incluídas por semana ou gere este conjunto com Sparks.
+At %{count} couples, you get a year of Premium.
+Atinge aici pentru 50% reducere la Candle Premium doar azi.
+Atinge aici pentru 50% reducere la Candle Premium, din partea noastră.
+Atinge pentru upgrade și deblochează peste 3000 de întrebări, numărători inverse, toate categoriile și multe altele
+Atingiu o limite semanal de geração de ideias de encontros.
+Atingiu o limite semanal de geração de ideias de encontros. Faça upgrade para Premium para mais gerações por semana.
+Atingiu o seu limite de atualizações de ideias de encontros para esta semana! Por favor, aguarde %{time} para atualizar novamente.
+Atualizar para Candle Premium
+Atualizar para Premium
+Au fost folosite %{count} înghețări ale seriei, dar seria ta de %{streakCount} zile s-a încheiat. Restaureaz-o pentru jumătate din numărul obișnuit de Sparks.
+Auf Candle Premium upgraden
+Auf Premium upgraden
+Avete entrambi Premium
+Aveți amândoi Premium
+BackendPlayStoreQuotaExceeded
+Baixe o Candle com meu link de convite. Conectem-se primeiro e ganhem um mês grátis de Candle Premium!
+Banner de bienvenida a Premium
+Banner de boas-vindas ao Premium
+Banner de bun venit Premium
+Banner di benvenuto Premium
+Bannière de bienvenue Premium
+Behalte Premium und alles, was du an Candle liebst.
+Bei %{count} Paaren bekommst du ein Jahr Premium.
+Bem-vindo(a) ao Candle Premium 💛
+Benvenuto/a su Candle Premium 💛
+Bienvenido/a a Candle Premium 💛
+Bienvenue sur Candle Premium 💛
+BucketedRateLimiter
+Bucură-te de 2x mai multe întrebări zilnice cu Candle Premium!
+Bun venit pe Candle Premium 💛
+Buy with your Sparks to cover the streak you both share.
+Cada um de vocês tem a própria carteira de Sparks.
+Cada um tem o próprio saldo. Ganhem Sparks mantendo a sequência juntos.
+Candle Premium
+Candle Premium entdecken
+Candle Premium holen
+Candle Premium trial: %{count} days left
+Candle Premium trial: 1 day left
+Candle Premium 试用：剩余 %{count} 天
+Candle Premium 试用：剩余 1 天
+Candle Premium-Testversion: noch %{count} Tage
+Candle Premium-Testversion: noch 1 Tag
+Candle Premiumになりました！
+Candle Premiumの
+Candleの%{couples}の中で、ふたりは%{rank}位だよ！
+Candleの%{couples}の中で、ふたりは1位のカップルだよ！
+Candle의 %{couples} 중 %{rank}위야!
+Candle의 %{couples} 중 1위 커플이야!
+Ce cadeau est réservé aux nouveaux couples
+Cela prend plus de temps que prévu. Rouvrez Candle dans quelques minutes ou contactez l’assistance si vos Sparks n’apparaissent pas.
+Cet achat ajoute %{amount} Sparks et rétablira votre solde à 0.
+Cet achat ajoute %{amount} Sparks. Votre solde passera de %{currentBalance} à %{resultingBalance}.
+Check out the Candle app! 💌  It has daily prompts, fun challenges, and photo games.
+Cheltuiește Sparks pe boost-uri pentru propriile jocuri.
+Cheltuiește Sparks pe seria voastră comună.
+Choisissez le nombre de Sparks à envoyer.
+Choose how many Sparks to send.
+Ci dispiace che Premium non abbia funzionato bene. Il nostro team è già al lavoro: mantieni Premium mentre risolviamo il problema.
+Ci piacerebbe avere un’altra possibilità. Mantieni Premium e dicci come potremmo migliorarlo.
+Cinci cupluri s-au alăturat prin invitația ta. Candle Premium e din partea noastră timp de un an.
+Cinco casais entraram com seu convite. O Candle Premium é por nossa conta durante um ano.
+Cinco parejas se unieron con tu invitación. Candle Premium corre por nuestra cuenta durante un año.
+Cineva ți-a folosit invitația, acum are și el/ea Premium
+Cinq couples ont rejoint Candle grâce à votre invitation. Candle Premium vous est offert pendant un an.
+Cinque coppie si sono unite con il tuo invito. Candle Premium te lo offriamo noi per un anno.
+Claim %{count} spark
+Claim %{count} sparks
+Claim your free Sparks
+Claim, buy, or receive more Sparks first.
+Close streak freeze saved modal
+Colectează-ți Sparks gratuite de azi.
+Collect your free Sparks for today.
+Com %{count} casais, você ganha um ano de Premium.
+Comparte tu código con amigos. Cuando se emparejen con su pareja e ingresen tu código, ¡ambos obtendrán 1 mes de Premium gratis!
+Comparte tu código con amigos. Cuando se emparejen con su pareja e ingresen tu código, ¡obtendrán 1 mes de Premium gratis!
+Complete Daily Challenge
+Compre com seus Sparks para proteger a sequência de vocês.
+Comptes à rebours illimités
+Con %{count} parejas, consigues un año de Premium.
+Condividi il tuo codice con gli amici. Quando si abbinano con il loro partner e inseriscono il tuo codice, riceveranno 1 mese di Premium gratuito!
+Condividi il tuo codice con gli amici. Quando si abbinano con il loro partner e inseriscono il tuo codice, riceverete entrambi 1 mese di Premium gratuito!
+Confirm upgrade
+Confirm upgrade ∙ {{formattedPrice}}
+Confirmar upgrade
+Confirmar upgrade ∙ {{formattedPrice}}
+Conheça os Sparks
+ConnectPremiumHeaderRow
+ConnectPremiumRow
+Conserva Premium y todo lo que te gusta de Candle.
+Conservarás el acceso Premium hasta que termine tu período de facturación. Nos encantará recibirte de nuevo cuando quieras.
+Consigue Candle Premium
+Consigue más Sparks para comprar este artículo.
+Contagens regressivas ilimitadas
+Conti alla rovescia illimitati
+Continue Daily Challenge
+Controleer je betaalgegevens en bevestig de upgrade
+Convide %{count} casais para ganhar um ano grátis de Candle Premium!
+Creating meaningful daily moments
+Cuando se reembolsa una compra dentro de la app, se eliminan los Sparks concedidos por esa compra. Si algunos ya se habían usado, tu saldo puede volverse negativo.
+Cuentas regresivas ilimitadas
+Cumpără-le cu Sparks pentru a proteja seria voastră comună.
+Când o achiziție în aplicație este rambursată, Sparks acordate prin acea achiziție sunt eliminate. Dacă unele au fost deja folosite, soldul tău poate deveni negativ.
+Căutarea este limitată la notițele descărcate.
+Dacă ai anulat din Abonamente, Premium rămâne activ până la sfârșitul perioadei de facturare.
+Daily Challenge
+Daily Deck Question Limit Reached
+Daily Delight
+Daily Instructions Card Seen
+Daily Limit Bonus Question Answered
+Daily Limit Card Shown
+Daily Limit Key Locked
+Daily Photo
+Daily Reminder
+Daily Snaps werden mit deiner Partnerin oder deinem Partner geteilt. Verbinde dich mit jemandem, bevor du einen sendest.
+Daily Sparks
+Daily activities
+Daily challenge complete!
+Daily snaps are shared with your partner. Pair with someone before sending one.
+DailyAffinityEpisode
+DailyAffinitySession
+DailyAutoOpen
+DailyChallengeButton
+DailyChallengeHost
+DailyChallengeModal
+DailyDateIdeaCard
+DailyDeckContext
+DailyDeckSession
+DailyGoalScreen
+DailyPhotoMedium
+DailyPhotoWidget
+DailyQuestionClient
+DailyQuestionsProvider
+DailyQuestionsProvider is required
+DailyReminder
+DailySnapCell
+DailySnapError
+DailySwiper
+DailyUpdateWidget
+Das sind Sparks
+Day's wrap (Premium)
+De ce anulezi Premium?
+Deblochează număr nelimitat de countdown-uri
+Deblochează numărători inverse nelimitate
+Deblochează o provocare aleatorie cu Sparks
+Deblochează toate jocurile cu Premium
+Deblochează toate pachetele cu Premium
+Deblochează toate întrebările cu Premium
+Dein Kauf wird noch bestätigt. Deine Sparks erscheinen automatisch, bitte warte einen Moment.
+Dein Premium läuft einfach weiter. Gib den Link lieber an ein anderes Paar weiter.
+Dein Premium-Tarif wurde aktualisiert.
+Dein Serien-Freeze wurde verwendet, aber deine %{streakCount}-Tage-Serie ist trotzdem beendet. Stelle sie für die Hälfte der üblichen Sparks wieder her.
+Dein Sparks-Guthaben wurde angepasst
+Deine Verbindung scheint unvollständig zu sein. Versuche, dich erneut zu verbinden, bevor du einen Daily Snap sendest.
+DelayedFreeze
+Desbloquea cuentas regresivas ilimitadas
+Desbloquea todas las preguntas con Premium
+Desbloquea todos los juegos con Premium
+Desbloquea un desafío aleatorio con Sparks
+Desbloquear todos los mazos con Premium
+Desbloquear todos os decks com Premium
+Desbloquear todos os jogos com Premium
+Desbloqueia contagens decrescentes ilimitadas
+Desbloqueie contagens regressivas ilimitadas
+Desbloqueie todas as perguntas com Premium
+Desbloqueie um desafio aleatório com Sparks
+Descarga Candle con mi enlace de invitación. ¡Conéctate primero con tu pareja y consigue un mes gratis de Candle Premium!
+Deschide o confirmare în care poți alege câte Sparks să trimiți.
+Deschide setările abonamentelor din App Store sau Google Play pentru a gestiona Premium.
+Descoperă Candle Premium
+Despre Sparks
+DiagnosticsClient: Early return increment as reaching memory limit
+DiagnosticsClient: Early return recordEvent as reaching memory limit
+DiagnosticsClient: Early return recordHistogram as reaching memory limit
+DiagnosticsClient: Early return setTags as reaching memory limit
+Die Einladung deines/deiner Freund/in hat dir einen Gratismonat Candle Premium beschert.
+Die Premium-Funktionen waren für mich nicht hilfreich
+Dieser Kauf fügt %{amount} Sparks hinzu und stellt dein Guthaben auf 0 zurück.
+Dieser Kauf fügt %{amount} Sparks hinzu. Dein Guthaben ändert sich von %{currentBalance} auf %{resultingBalance}.
+Dieses Sparks-Paket ist noch nicht verfügbar.
+Distribuie codul tău prietenilor. Când aceștia se conectează cu partenerul lor și introduc codul tău, amândoi veți primi 1 lună de Premium gratuit!
+Distribuie codul tău prietenilor. Când aceștia se conectează cu partenerul lor și introduc codul tău, vor primi 1 lună de Premium gratuit!
+Do the daily challenge
+Domande e categorie illimitate
+Domande giornaliere e serie illimitate
+Don't leave Sparks behind
+Du behältst den Premium-Zugriff bis zum Ende deines Abrechnungszeitraums. Wir freuen uns jederzeit auf deine Rückkehr.
+Du erhältst 100 Sparks, wenn du das Quiz zum ersten Mal abschließt. Wiederholungen bringen keine Sparks.
+Du hast %{amount} Sparks verdient
+Du hast %{amount} Sparks verdient!
+Du hast Candle Premium
+Du hast das Quiz abgeschlossen! Zur Feier gibt es %{amount} Sparks.
+Du hast dein Limit für das Aktualisieren von Date-Ideen diese Woche erreicht! Bitte warte %{time}, um erneut zu aktualisieren.
+Du hast dein wöchentliches Limit für Date-Ideen erreicht.
+Du hast dein wöchentliches Limit für Date-Ideen erreicht. Upgrade auf Premium für mehr Generierungen pro Woche.
+Du hast deine drei enthaltenen Generierungen genutzt. Generiere ein weiteres Set mit Sparks.
+Du hast gerade einen Gratismonat Candle Premium verschenkt!
+Du hast heute %{answeredTodayByUser} von %{dailyQuestionLimit} Fragen beantwortet.
+Du hast schon Premium
+Du hast {Amount} Sparks erhalten! ✨
+Du kannst noch {{sparks}} Sparks abholen, bevor die Quests neu starten.
+Du musst mit einem Partner verbunden sein, um Sparks zu kaufen, abzuholen oder zu nutzen.
+Durch eine erstattete Bestellung wurden %{amount} Sparks entfernt. Da einige Sparks bereits verwendet wurden, beträgt dein aktuelles Guthaben %{balance}.
+Durează mai mult decât era de așteptat. Redeschide Candle peste câteva minute sau contactează asistența dacă Sparks nu apar.
+Débloquer les comptes à rebours illimités
+Débloquer tous les jeux avec Premium
+Débloquez les comptes à rebours illimités
+Débloquez toutes les questions avec Premium
+Débloquez un défi aléatoire avec des Sparks
+Découvrir Candle Premium
+Dê um mês grátis, ganhe um mês grátis de Candle Premium
+Each partner has their own Sparks wallet.
+Earn 100 Sparks when you complete the quiz for the first time. Retakes earn no Sparks.
+Ecco gli Sparks
+Ecco un mese extra di Candle Premium da parte nostra!
+Ein Gratismonat Candle Premium für dich und deinen Partner.
+Ein Jahr Premium
+Ein Serien-Freeze hat gestern deine %{streakCount}-Tage-Serie geschützt.
+Ein anderes Paar schenkt dir einen Gratismonat Candle Premium
+Eine oder mehrere erstattete Bestellungen haben dein Guthaben ins Minus gebracht. Sparks, die du verdienst oder kaufst, bringen es wieder näher an null.
+Elige cuántos Sparks quieres enviar.
+Enjoy 2x the daily questions with Candle Premium!
+Enviar Sparks para %{name}
+Es dauert länger als erwartet. Öffne Candle in ein paar Minuten erneut oder kontaktiere den Support, falls deine Sparks nicht erscheinen.
+Es kostet jetzt %{price} Sparks. Schau es dir vor dem Kauf noch einmal an.
+Es sieht so aus, als hättest du Candle Premium bereits abonniert, möglicherweise unter einem anderen Konto.
+Es tut uns leid, dass Premium nicht reibungslos lief. Unser Team arbeitet daran, behalte Premium, während wir das Problem beheben.
+Escolha quantos Sparks quer enviar.
+Esplora Candle Premium
+Essai Candle Premium : %{count} jours restants
+Essai Candle Premium : 1 jour restant
+Essayer Premium gratuitement !
+Esta compra adiciona %{amount} Sparks e restaurará seu saldo para 0.
+Esta compra adiciona %{amount} Sparks. Seu saldo mudará de %{currentBalance} para %{resultingBalance}.
+Esta compra añade %{amount} Sparks y restablecerá tu saldo a 0.
+Esta compra añade %{amount} Sparks. Tu saldo cambiará de %{currentBalance} a %{resultingBalance}.
+Este pacote de Sparks ainda não está disponível.
+Está a demorar mais do que o esperado. Abre o Candle novamente dentro de alguns minutos ou contacta o suporte se os Sparks não aparecerem.
+Está tardando más de lo esperado. Vuelve a abrir Candle en unos minutos o contacta con soporte si tus Sparks no aparecen.
+Estás en Candle Premium
+Eure erste Verbindung steht! Hier sind %{amount} Sparks für den Anfang.
+Event exceeds keepalive size limit (
+Every couple you invite gets a free month.
+Every couple you invite gets a month free, and you and your partner each earn Sparks.
+Every couple you invite gets a month free.
+Every deck and 2x daily questions
+Experimentar Premium gratuitamente!
+Explorar Candle Premium
+Explore Candle Premium
+External storage free size in bytes.
+Ești pe Candle Premium
+Failed to start date idea generation: %{error}
+Fazer upgrade
+Fazer upgrade da sua assinatura
+Feel free to grab a coffee in the meantime...
+Fiecare partener are propriul portofel de Sparks.
+Five couples joined with your invite. Candle Premium is on us for a year.
+Folosește codul meu după ce te conectezi cu partenerul pentru o lună GRATUITĂ de Candle Premium!
+Free Questions Checkpoint Continue Button Tapped
+Free Questions Checkpoint Explore Premium Button Tapped
+Free Questions Checkpoint Page Viewed
+Free Streak Restore Completed
+Free Trial
+Free corners
+Free device storage in bytes.
+Free memory available before a garbage collection would be triggered by the Android Runtime, in bytes
+Free memory available before an OutOfMemoryError would be thrown by the Android Runtime, in bytes
+Free memory available to the process as reported by the Android Runtime, in bytes
+Free system memory in bytes.
+FreeBSD
+FreeQuestionsLimitCard
+FreeTrial
+Freeze
+Funcțiile Premium nu mi s-au părut utile
+Fünf Paare sind über deine Einladung beigetreten. Candle Premium geht ein Jahr lang auf uns.
+Fă cunoștință cu Sparks
+G1 Young Generation
+Gagne 100 Sparks en terminant le quiz pour la première fois. Le refaire ne rapporte pas de Sparks.
+Gana 100 Sparks al completar el cuestionario por primera vez. Repetirlo no da Sparks.
+Ganhaste %{amount} Sparks
+Ganhe 100 Sparks ao concluir o quiz pela primeira vez. Refazer o quiz não rende Sparks.
+Ganhe Candle Premium de graça
+Garder Premium
+Garder Premium avec %{discount} % de réduction
+Garder Premium pour %{price} par an
+Gardez Premium et tout ce que vous aimez dans Candle.
+Generation Error
+Genieß doppelt so viele tägliche Fragen mit Candle Premium!
+Get Candle Premium
+Get Candle Premium for Free
+Get Candle using my invite link. Pair first and get a free month of Candle Premium!
+Get Sparks
+Get more Sparks
+Get more Sparks to purchase this item.
+Get more with Premium.
+Get sparks
+GetSparksList
+Gib deine Sparks für Boosts in deinen eigenen Spielen aus.
+Gib deine Sparks für eure gemeinsame Serie aus.
+Gift a free month
+Gift a free month of Candle Premium to your friends!
+Gift a free month,
+Gift a free month, get a free month
+Gift a friend a free month!
+Gift them Sparks from your wallet
+Give a free month, get a free month of Candle Premium
+Give a free month, get a free month.
+Goditi il doppio delle domande giornaliere con Candle Premium!
+Gostaríamos de ter outra oportunidade. Mantém o Premium e diz-nos como o podemos melhorar.
+Guadagni 100 Sparks quando completi il quiz per la prima volta. Ripeterlo non dà Sparks.
+Hai Candle Premium
+Hai appena regalato un mese gratuito di Candle Premium!
+Hai completato il quiz! Ecco %{amount} Sparks per festeggiare.
+Hai creato la tua prima connessione! Ecco %{amount} Sparks per iniziare.
+Hai già Premium
+Hai guadagnato %{amount} Sparks
+Hai guadagnato %{amount} Sparks!
+Hai raggiunto il limite di aggiornamenti per le idee di appuntamenti questa settimana! Attendi %{time} per aggiornare di nuovo.
+Hai raggiunto il tuo limite settimanale di generazioni di idee per appuntamenti.
+Hai raggiunto il tuo limite settimanale di generazioni di idee per appuntamenti. Passa a Premium per più generazioni a settimana.
+Hai ricevuto {Amount} Sparks! ✨
+Hai risposto a %{answeredTodayByUser} domande su %{dailyQuestionLimit} oggi.
+Hai usato le tre generazioni incluse. Genera un altro set con gli Sparks.
+Hai {{sparks}} Sparks da riscattare prima che le missioni ricomincino.
+Has alcanzado tu límite semanal de generaciones de ideas de citas. Mejora a Premium para más generaciones por semana.
+Has ganado %{amount} Sparks
+Has respondido %{answeredTodayByUser} de %{dailyQuestionLimit} preguntas hoy.
+Here's an extra month of Candle Premium on us!
+Hier ist ein extra Monat Candle Premium von uns!
+Hol dir Candle Premium kostenlos
+Hol dir Candle über meinen Einladungslink. Verbindet euch zuerst und bekommt einen Gratismonat Candle Premium!
+Hol dir deine gratis Sparks
+Hol dir deine gratis Sparks für heute.
+Hol dir mehr Sparks, um diesen Artikel zu kaufen.
+Hol dir, kauf oder erhalte zuerst mehr Sparks.
+How much time will you give your relationship daily?
+I didn’t find Premium features valuable
+I just wanted to try Premium
+Ia Candle cu linkul meu de invitație. Conectează-te mai întâi cu partenerul și primești o lună gratuită de Candle Premium!
+Iată o lună în plus de Candle Premium din partea noastră!
+Ich wollte Premium nur ausprobieren
+If you canceled in subscriptions, Premium stays active until your billing period ends.
+Ihr habt beide Premium
+Ihr habt jetzt Candle Premium!
+Ihr seid Nr. %{rank} von %{couples} auf Candle!
+Ihr seid das Paar Nr. 1 von %{couples} auf Candle!
+Il semblerait que vous soyez déjà abonné à Candle Premium, peut-être sous un autre compte.
+Il tuo Premium continua come sempre. Passa il link a un'altra coppia.
+Il tuo acquisto è ancora in fase di conferma. Gli Sparks appariranno automaticamente, attendi qualche istante.
+Il tuo blocco serie è stato usato, ma la tua serie di %{streakCount} giorni è comunque terminata. Ripristinala con la metà degli Sparks.
+Il tuo piano Premium è stato aggiornato.
+Il tuo saldo Sparks è stato rettificato
+Included generations reset in %{time}
+Informazioni sugli Sparks
+Insufficient Sparks
+Invalid state. Feel free to submit a bug or reach out to support here: https://clerk.com/support
+Invia Sparks a %{name}
+Invita %{count} coppie per avere un anno di Candle Premium gratis!
+Invitația prietenului/ei tale ți-a oferit o lună gratuită de Candle Premium.
+Invite %{count} couples to get a free year of Candle Premium!
+Invite couples to
+Invitez %{count} couples pour obtenir un an de Candle Premium offert !
+Invitez des couples pour
+Invită %{count} cupluri ca să primești un an gratuit de Candle Premium!
+It seems like you've already subscribed to Candle Premium, perhaps under a different account. 
+It's %{price} Sparks now. Take another look before buying.
+Je voulais simplement essayer Premium
+Jeder Partner hat sein eigenes Sparks-Guthaben.
+Jeder von euch hat sein eigenes Guthaben. Verdient Sparks, indem ihr eure Serie gemeinsam haltet.
+Jemand hat deine Einladung eingelöst und hat jetzt auch Premium
+Kauf sie mit deinen Sparks, um eure gemeinsame Serie zu schützen.
+Keep Premium
+Keep Premium %{discount}% off
+Keep Premium and everything you love about Candle.
+Keep Premium for %{price} / year
+Keep my free trial
+L'invitation de ton ami(e) t'offre un mois gratuit de Candle Premium.
+L'invito del tuo amico/a ti ha dato un mese gratis di Candle Premium.
+La %{count} cupluri, primești un an de Premium.
+La búsqueda se limita a las notas descargadas.
+La invitación de tu amigo/a te dio un mes gratis de Candle Premium.
+La plupart des couples trouvent leur fonctionnalité préférée pendant la deuxième semaine. Continuez à explorer plus de 3 000 questions, jeux et widgets.
+La recherche se limite aux notes téléchargées.
+La ricerca è limitata alle note scaricate.
+Lade %{count} Paare ein und bekomm ein Jahr Candle Premium gratis!
+Lade Sparks auf, schütze deine Serie und booste deine Spiele.
+Lamentamos que o Premium não tenha funcionado bem. A nossa equipa já está a tratar do assunto, mantém o Premium enquanto o resolvemos.
+Las Sparks son la moneda de Candle dentro de la app. Gánenlas estando presentes juntos. Gástenlas en caprichos.
+Las funciones Premium no me parecieron útiles
+Lass keine Sparks liegen
+Le Sparks sono la valuta in-app di Candle. Guadagnatele partecipando insieme. Spendetele in piccoli premi.
+Le funzioni Premium non mi sono sembrate utili
+Les Sparks sont la monnaie intégrée de Candle. Gagnez-en en étant présents ensemble. Dépensez-les pour vous faire plaisir.
+Les fonctionnalités Premium ne m’ont pas été utiles
+LimitCardContent
+LimitCardMaterial
+Limita de reîmprospătare a fost atinsă!
+Limitado
+Limitat
+Limitato
+Limite d'actualisation atteinte !
+Limite de atualização atingido!
+Limite de atualizações atingido!
+Limite de pedidos
+Limite de rafraîchissement atteinte !
+Limite de requêtes
+Limite di aggiornamenti raggiunto!
+Limite di aggiornamento raggiunto!
+Limite di richieste
+Limited
+Limited-time discount. Auto-renews at the standard rate. Cancel anytime.
+Limits the model to only consider the K most likely next tokens, where K is an integer (e.g., top_k=20 means only the 20 highest probability tokens are considered).
+Limité
+Limită de reîmprospătare atinsă!
+Limită de solicitări
+Lorsqu’un achat intégré est remboursé, les Sparks accordés par cet achat sont retirés. Si certains avaient déjà été utilisés, votre solde peut devenir négatif.
+Mais um mês de Candle Premium por nossa conta!
+MakeFreeTypeFaceFromData
+Mantener Premium
+Mantener Premium con %{discount} % de descuento
+Mantener Premium por %{price} al año
+Manter Premium
+Manter Premium com %{discount}% de desconto
+Manter Premium por %{price} por ano
+Manterrai l’accesso Premium fino alla fine del periodo di fatturazione. Saremo felici di riaverti quando vorrai.
+Manterás o acesso Premium até ao fim do período de faturação. Teremos todo o gosto em receber-te de volta quando quiseres.
+Mantieni Premium
+Mantieni Premium con il %{discount}% di sconto
+Mantieni Premium e tutto ciò che ami di Candle.
+Mantieni Premium per %{price} all’anno
+Mantém o Premium e tudo aquilo de que gostas no Candle.
+Meet Sparks
+Mehr Sparks holen
+Mejora a Candle Premium
+Mejora a Premium para tener tres generaciones incluidas por semana, o genera este grupo con Sparks.
+Mejorar a Premium
+Melde dich bitte erneut an und versuche dann, deinen Daily Snap zu senden.
+Metrics batch exceeded the server size limit and was dropped
+Missing Sparks achievement reward for 
+Mit Premium mehr erhalten.
+Mit Premium sind drei Generierungen pro Woche enthalten. Oder generiere dieses Set mit Sparks.
+Most couples find their favorite feature in week two. Keep exploring 3,000+ prompts, games and widgets.
+Ne laissez pas vos Sparks derrière vous
+Ne pare rău că Premium nu a funcționat bine. Echipa noastră lucrează deja la asta, păstrează Premium cât timp remediem problema.
+Ne-ar plăcea să mai avem o șansă. Păstrează Premium și spune-ne cum îl putem îmbunătăți.
+New daily photo!
+Next free Spark in %{hours}h %{minutes}m
+Next free claim tomorrow
+Nicht genug Sparks
+No dejes Sparks sin reclamar
+Noch %{count} Freezes übrig. Schließ heute ab, damit deine Serie wächst.
+Noch 1 Freeze übrig. Schließ heute ab, damit deine Serie wächst.
+Non lasciare indietro i tuoi Sparks
+Normalement 300 Sparks.
+Normalerweise 300 Sparks.
+Normally 300 Sparks.
+Normalmente 300 Sparks.
+Nos encantaría tener otra oportunidad. Mantén Premium y cuéntanos qué podríamos mejorar.
+Not enough Sparks
+NotEnoughSparksContent
+NotEnoughSparksSheet
+Nous aimerions avoir une autre chance. Gardez Premium et dites-nous comment l’améliorer.
+Nous sommes désolés que Premium n’ait pas bien fonctionné. Notre équipe s’en occupe : gardez Premium pendant que nous corrigeons le problème.
+Nous voulons que vous essayiez Candle Premium gratuitement.
+Nu lăsa Sparks în urmă
+Numărători inverse nelimitate
+Nutze meinen Code, sobald ihr euch verbunden habt, für einen Monat Candle Premium GRATIS!
+Não deixe Sparks para trás
+O Premium está ativo para você e seu par até %{date}.
+O Premium está ativo para você e seu par.
+O achiziție rambursată a eliminat %{amount} Sparks. Deoarece unele Sparks fuseseră deja folosite, soldul tău actual este %{balance}.
+O convite do seu amigo(a) te deu um mês grátis de Candle Premium.
+O lună gratuită de Candle Premium pentru tine și partenerul tău.
+O teu plano Premium foi atualizado.
+Obtener más Sparks
+Obtenez plus avec Premium.
+Obtenha mais Sparks para comprar este item.
+Obtenha mais com o Premium.
+Obtenha o Candle Premium
+Obtenir Candle Premium
+Obtenir plus de Sparks
+Obter Candle Premium
+Obter Sparks
+Obter mais Sparks
+Obtiens Candle Premium gratuitement
+Obtiens plus de Sparks pour acheter cet article.
+Obtén Candle Premium
+Obtén Candle Premium gratis
+Obtén más con Premium.
+Obține Candle Premium
+Obține Sparks
+Obține mai multe Sparks
+Obține mai multe Sparks ca să cumperi acest articol.
+Obține mai multe cu Premium.
+Ofereça um mês grátis de Candle Premium aos seus amigos!
+Oferă o lună gratuită și primești o lună gratuită de Candle Premium
+Oferă prietenilor tăi o lună gratuită de Candle Premium!
+Oferă-i Sparks din portofelul tău
+Offrez un mois gratuit de Candle Premium à vos amis !
+Offrez un mois gratuit, recevez un mois gratuit de Candle Premium
+Ognuno di voi ha il proprio portafoglio di Sparks.
+Onboarding Daily Streak Reward Page Next Button Tapped
+Onboarding Daily Streak Reward Page Viewed
+Onboarding Earned Sparks Collected
+Onboarding Earned Sparks Page Next Button Tapped
+Onboarding Earned Sparks Page Viewed
+Once you pair, dress Ember in looks you buy with Sparks.
+Once you pair, you'll get new quests to do together every week. Finish them to earn Sparks and XP that grow Ember.
+One or more refunded purchases caused your balance to become negative. Sparks you earn or purchase will move it back toward zero.
+Opens a confirmation where you can choose how many Sparks to send.
+Ora avete Candle Premium!
+Otra pareja te regaló un mes gratis de Candle Premium
+Ottieni Candle Premium
+Ottieni Candle Premium gratis
+Ottieni Sparks
+Ottieni altri Sparks
+Ottieni di più con Premium.
+Ottieni più Sparks per acquistare questo articolo.
+Outro casal te deu um mês grátis de Candle Premium
+Ouvre une confirmation permettant de choisir le nombre de Sparks à envoyer.
+Ouvrez les réglages d’abonnement de l’App Store ou de Google Play pour gérer Premium.
+Pair to use Sparks
+Parece que já subscreveu o Candle Premium, talvez numa conta diferente. 
+Parece que ya te has suscrito a Candle Premium, quizás con una cuenta diferente. 
+Partagez votre code avec vos amis. Lorsqu'ils se connectent avec leur partenaire et saisissent votre code, ils recevront 1 mois de Premium gratuit !
+Partagez votre code avec vos amis. Lorsqu'ils se connectent avec leur partenaire et saisissent votre code, vous recevrez tous les deux 1 mois de Premium gratuit !
+Partilhe o seu código com amigos. Quando eles emparelharem com o parceiro e inserirem o seu código, ambos receberão 1 mês de Premium grátis!
+Partilhe o seu código com amigos. Quando eles emparelharem com o parceiro e inserirem o seu código, receberão 1 mês de Premium grátis!
+Passa a Candle Premium
+Passa a Premium
+Passa a Premium per tre generazioni incluse a settimana, oppure genera questo set con gli Sparks.
+Passer à Candle Premium
+Passer à Premium
+Passez à Premium pour trois générations incluses par semaine, ou générez cette série avec des Sparks.
+Passing a string to ConvexReactClient.setAuth is no longer supported, please upgrade to passing in an async function to handle reauthentication.
+Perché vuoi annullare Premium?
+Perguntas diárias e sequências ilimitadas
+Perguntas e categorias ilimitadas
+Perioadă de probă Candle Premium: %{count} zile rămase
+Perioadă de probă Candle Premium: 1 zi rămasă
+Planul tău Premium a fost actualizat.
+Please open your App Store or Google Play subscription settings to manage Premium.
+Please sign in again and try sending your daily snap.
+Porque estás a cancelar o Premium?
+Potvrdit upgrade
+Potvrdit upgrade ∙ {{formattedPrice}}
+Pourquoi résiliez-vous Premium ?
+Preguntas diarias y rachas ilimitadas
+Preguntas y categorías ilimitadas
+Premium
+Premium 1年分
+Premium 1년
+Premium Annual
+Premium Lifetime
+Premium Monthly
+Premium Upsell Preview Card Viewed
+Premium Upsell Subscribe Button Tapped
+Premium Weekly
+Premium a vita
+Premium access until %{date}
+Premium annuale
+Premium annuel
+Premium anual
+Premium behalten
+Premium behalten für %{price} pro Jahr
+Premium de por vida
+Premium e activ pentru tine și partenerul tău până pe %{date}.
+Premium e activ pentru tine și partenerul tău.
+Premium est activé pour vous et votre partenaire jusqu'au %{date}.
+Premium est activé pour vous et votre partenaire.
+Premium está activo para ti y tu pareja hasta el %{date}.
+Premium está activo para ti y tu pareja.
+Premium hebdomadaire
+Premium is on for you and your partner until %{date}.
+Premium is on for you and your partner.
+Premium ist für dich und deinen Partner aktiv.
+Premium ist für dich und deinen Partner bis zum %{date} aktiv.
+Premium jährlich
+Premium kostenlos testen!
+Premium lebenslang
+Premium lunar
+Premium mensal
+Premium mensile
+Premium mensual
+Premium mensuel
+Premium mit %{discount} % Rabatt behalten
+Premium monatlich
+Premium para los dos
+Premium pe viață
+Premium semanal
+Premium settimanale
+Premium săptămânal
+Premium vitalício
+Premium welcome banner
+Premium wöchentlich
+Premium à vie
+Premium è attivo per te e il tuo partner fino al %{date}.
+Premium è attivo per te e il tuo partner.
+Premium включён для вас и вашего партнёра до %{date}.
+Premium включён для вас и вашего партнёра.
+Premium на год
+Premium на месяц
+Premium на неделю
+Premium навсегда
+Premium الأسبوعية
+Premium السنوية
+Premium الشهرية
+Premium مدى الحياة
+Premium مفعّل لك ولشريكك حتى %{date}.
+Premium مفعّل لك ولشريكك.
+Premium 使用权截至 %{date}
+Premium 周度方案
+Premium 年度方案
+Premium 月度方案
+Premium 欢迎横幅
+Premium 终身方案
+Premium 환영 배너
+Premium-Willkommensbanner
+Premium-Zugriff bis %{date}
+Premium-ul tău continuă la fel. Dă linkul mai departe altui cuplu.
+PremiumBanner
+PremiumCrownGraphic
+PremiumCrownIcon
+PremiumGameSparkTopUpSheet
+PremiumOffer
+PremiumUpgradeButton
+Premiumですべての質問をアンロック
+Premiumウェルカムバナー
+Premium으로 모든 질문 잠금 해제
+Presenteie com Sparks da sua carteira
+Prima riscatta, acquista o ricevi altri Sparks.
+Primește Candle Premium gratuit
+Primești 100 Sparks când termini testul pentru prima dată. Repetarea testului nu oferă Sparks.
+ProductInfoFreeTrialDuration
+ProductInfoPriceAfterFreeTrial
+Profite de 2x plus de questions quotidiennes avec Candle Premium !
+Prova Premium gratis!
+Prova di Candle Premium: %{count} giorni rimanenti
+Prova di Candle Premium: 1 giorno rimanente
+Prueba de Candle Premium: queda 1 día
+Prueba de Candle Premium: quedan %{count} días
+Păstrează Premium
+Păstrează Premium cu %{discount}% reducere
+Păstrează Premium pentru %{price} pe an
+Păstrează Premium și tot ce îți place la Candle.
+Qualcuno ha usato il tuo invito, ora ha anche Premium
+Quando uma compra no app é reembolsada, os Sparks concedidos por ela são removidos. Se alguns já tiverem sido usados, seu saldo poderá ficar negativo.
+Quando un acquisto in-app viene rimborsato, gli Sparks assegnati con quell’acquisto vengono rimossi. Se alcuni erano già stati usati, il saldo può diventare negativo.
+Quelqu'un a utilisé ton invitation, il/elle a aussi Premium maintenant
+Queremos que experimente o Candle Premium gratuitamente.
+Queremos que pruebes Candle Premium gratis.
+Questions et catégories illimitées
+Questions quotidiennes et séries illimitées
+Questo acquisto aggiunge %{amount} Sparks e ripristinerà il saldo a 0.
+Questo acquisto aggiunge %{amount} Sparks. Il tuo saldo passerà da %{currentBalance} a %{resultingBalance}.
+Questo pacchetto di Sparks non è ancora disponibile.
+QuotaExceededError
+QuotaLimitedFeature
+Rambursarea uneia sau mai multor achiziții a făcut ca soldul tău să devină negativ. Sparks pe care le câștigi sau le cumperi îl vor apropia din nou de zero.
+Rate Limit
+Rate limit hit
+RateLimit
+RateLimitError
+Recarregue Sparks, proteja sua sequência e turbine seus jogos.
+Refresh limit reached!
+Regala Sparks dal tuo portafoglio
+Regala un mes y obtén otro de Candle Premium
+Regala un mese gratuito di Candle Premium ai tuoi amici!
+Regala un mese gratuito, ricevi un mese gratuito di Candle Premium
+ReplayDurationLimitError
+Resgate seus Sparks grátis
+Resgate seus Sparks grátis de hoje.
+Resgate, compre ou receba mais Sparks primeiro.
+Restaurar (Sparks)
+Restaurar la racha por %{count} Sparks
+Restaurar sequência por %{count} Sparks
+Restaurează (Sparks)
+Restaurează seria pentru %{count} Sparks
+Restaurer (Sparks)
+Restaurer la série pour %{count} Sparks
+Restore (Sparks)
+Restore for Free
+Restore for free
+Restore streak for %{count} Sparks
+Rettifica del rimborso Sparks
+Revendică, cumpără sau primește mai întâi mai multe Sparks.
+Revendică-ți Sparks gratuite
+Review your payment details and confirm upgrade
+Revise seus detalhes de pagamento e confirme o upgrade
+Reward: %{count} spark
+Reward: %{count} sparks
+Reîncarcă Sparks, protejează-ți seria și dă boost jocurilor tale.
+Ricarica Sparks, proteggi la tua serie e potenzia i tuoi giochi.
+Ripristina (Sparks)
+Ripristina la serie per %{count} Sparks
+Riscatta i tuoi Sparks gratis
+Riscatta i tuoi Sparks gratis di oggi.
+S-au alăturat %{count} cupluri. Premium e gratuit pentru tine și partenerul tău până pe %{date}.
+SELECT scope, sequence, generation, revision, body_version FROM note_search_notes WHERE note_id = ? AND user_id = ?
+SELECT scope, sequence, generation, revision, body_version, metadata_json FROM note_search_notes WHERE note_id = ? AND user_id = ?
+SELECT token, generation, ack_revision, updated_at,
+Sblocca conti alla rovescia illimitati
+Sblocca countdown illimitati
+Sblocca tutte le domande con Premium
+Sblocca tutti i giochi con Premium
+Sblocca tutti i mazzi con Premium
+Sblocca una sfida casuale con gli Sparks
+Scarica Candle con il mio link di invito. Collegati prima al tuo partner e ottieni un mese gratis di Candle Premium!
+Scegli quanti Sparks inviare.
+Schalte alle Fragen mit Premium frei
+Schalte mit Sparks eine Zufallsfrage frei
+Schenke Sparks aus deinem Guthaben
+Se ajustó tu saldo de Sparks
+Se cancelaste em Subscrições, o Premium permanece ativo até ao fim do período de faturação.
+Se déplace d'un nombre illimité de cases en diagonale.
+Se déplace d'un nombre illimité de cases en ligne droite ou en diagonale.
+Se déplace d'un nombre illimité de cases horizontalement ou verticalement.
+Se hai annullato in Abbonamenti, Premium resterà attivo fino alla fine del periodo di fatturazione.
+Se pare că ești deja abonat(ă) la Candle Premium, posibil cu un alt cont.
+Se unieron %{count} parejas. Premium es gratis para ti y tu pareja hasta el %{date}.
+Se usaron %{count} congeladores de racha, pero tu racha de %{streakCount} días terminó. Restáurala por la mitad de Sparks.
+Se usó tu congelador de racha, pero tu racha de %{streakCount} días terminó. Restáurala por la mitad de Sparks.
+Search is limited to downloaded notes.
+Sembra che tu abbia già sottoscritto Candle Premium, forse con un account diverso. 
+Send Sparks to %{name}
+Send it to another couple and they'll get a free month.
+SendSparksSheet
+Sentimos que Premium no haya funcionado bien. Nuestro equipo ya está trabajando en ello; mantén Premium mientras lo solucionamos.
+Sentry responded with status code 413. Envelope was discarded due to exceeding size limits.
+Serie für %{count} Sparks wiederherstellen
+Serien-Freeze
+Serien-Freezes
+Serving storage limits must be positive integers
+Setting a daily ritual for you two
+Setting consistent daily connection for you two
+Setting quick daily moments for you two
+Seu Premium continua como está. Passe o link para outro casal.
+Seu congelamento de sequência foi usado, mas sua sequência de %{streakCount} dias terminou mesmo assim. Restaure-a pela metade dos Sparks.
+Seu saldo de Sparks foi ajustado
+Share your code with friends. When they pair with their partner and enter your code, they'll get 1 month of Premium free!
+Share your code with friends. When they pair with their partner and enter your code, you'll both get 1 month of Premium free!
+Si cancelaste en Suscripciones, Premium seguirá activo hasta que termine tu período de facturación.
+Si sono unite %{count} coppie. Premium è gratis per te e il tuo partner fino al %{date}.
+Si vous avez résilié dans Abonnements, Premium reste actif jusqu’à la fin de votre période de facturation.
+Siete al n.%{rank} tra %{couples} su Candle!
+Siete la coppia n.1 tra %{couples} su Candle!
+Sobald ihr verbunden seid, bekommt ihr jede Woche neue Quests für euch zwei. Schließt sie ab, um Sparks und XP zu verdienen, mit denen Ember wächst.
+Sobald ihr verbunden seid, kleidet Ember in Looks, die ihr mit Sparks kauft.
+Sobre os Sparks
+Soldul tău Sparks a fost ajustat
+Solo quería probar Premium
+Someone redeemed your invite, they now have Premium too
+Sono stati usati %{count} blocchi serie, ma la tua serie di %{streakCount} giorni è comunque terminata. Ripristinala con la metà degli Sparks.
+Sorry Premium didn’t run smoothly. Our team is on it, keep Premium while we get it fixed for you.
+Span limits discarded data from "
+Spark pricing hooks must be used within SparksProvider
+Spark wallet hooks must be used within SparksProvider
+Sparks Action Tapped
+Sparks Pill Page Viewed
+Sparks Surface Viewed
+Sparks Transaction Completed
+Sparks Transaction Failed
+Sparks an %{name} senden
+Sparks are Candle's in-app currency. Earn them by showing up together. Spend them on treats.
+Sparks de revendicat: {{sparks}}. Ia-i până se resetează misiunile.
+Sparks diários
+Sparks giornalieri
+Sparks holen
+Sparks indisponibile
+Sparks indisponíveis
+Sparks insufficienti
+Sparks insuficiente
+Sparks insuficientes
+Sparks nicht verfügbar
+Sparks non disponibili
+Sparks refund adjustment
+Sparks sind Candles In-App-Währung. Verdient sie, indem ihr gemeinsam aktiv seid. Gebt sie für kleine Extras aus.
+Sparks sunt moneda din aplicația Candle. Câștigați-le fiind prezenți împreună. Cheltuiți-le pe mici recompense.
+Sparks são a moeda do Candle dentro do app. Ganhem Sparks participando juntos. Usem-nas para comprar mimos.
+Sparks unavailable
+Sparks zilnice
+Sparks для %{name}
+Sparks к получению: {{sparks}}. Заберите их, пока задания не обновились.
+Sparks недоступны
+Sparks اليومية
+Sparks غير كافية
+Sparks غير متاحة
+Sparks هي عملة Candle داخل التطبيق. اكسبوها من خلال التواجد معًا. أنفقوها على المكافآت.
+Sparks 不可用
+Sparks 不足
+Sparks 是 Candle 的应用内货币。两个人一起参与即可赚取。用它们兑换小惊喜吧。
+Sparks 退款调整
+Sparks-Erstattungsanpassung
+Sparks: %{count}
+SparksBanner
+SparksCount
+SparksIntro
+SparksIntroInfoModal
+SparksProvider
+SparksShopGlow
+SparksShopPage
+SparksShopScreen
+SparksTab
+Spend your Sparks on boosts for your own games.
+Spend your Sparks on the streak you share.
+Spendi i tuoi Sparks in potenziamenti per i tuoi giochi.
+Spendi i tuoi Sparks per la serie che condividete.
+Sta richiedendo più tempo del previsto. Riapri Candle tra qualche minuto o contatta l’assistenza se gli Sparks non appaiono.
+Start Daily Challenge
+Start free month
+Start your daily challenge to strengthen your connection.
+Streak Freeze
+Streak Freezes
+StreakFreezeSavedHost
+StreakFreezeSavedModal
+Studies show that real changes in connection usually start after about two weeks. Give your free trial a little more time before deciding.
+Sunteți cuplul nr. 1 din %{couples} de pe Candle!
+Sunteți pe locul %{rank} din %{couples} de pe Candle!
+Só queria experimentar o Premium
+Take a few minutes and finish your daily challenge!
+Tap here for 50% off Candle Premium, on us.
+Tap here to get 50% off Candle Premium only today, on us.
+Tap here to start your daily challenge.
+Tap to start your daily challenge with {{partnerName}}.
+Tap to start your daily challenge.
+Tap to upgrade to unlock 3000+ questions, countdowns, all categories and more
+Teile deinen Code mit Freunden. Wenn sie sich mit ihrem Partner verbinden und deinen Code eingeben, erhalten sie 1 Monat Premium gratis!
+Teile deinen Code mit Freunden. Wenn sie sich mit ihrem Partner verbinden und deinen Code eingeben, erhaltet ihr beide 1 Monat Premium gratis!
+Teste do Candle Premium: falta 1 dia
+Teste do Candle Premium: faltam %{count} dias
+The delimiter used to group objects in an R2 list operation
+The four corners are free spaces — they count as a chip of any color for either player.
+The fraction of the model context window utilized by this generation.
+The maximum context window size supported by the model for this generation.
+The subscription price was updated to include tax based on your billing address. Free trial still applies. Review and try again.
+The value of the `Limit` request parameter.
+They pair up and get a free month.
+This Sparks pack is not available yet.
+This code has reached its usage limit.
+This gift is for new couples
+This is taking longer than expected. Reopen Candle in a few minutes, or contact support if your Sparks don't appear.
+This purchase adds %{amount} Sparks and will restore your balance to 0.
+This purchase adds %{amount} Sparks. Your balance will change from %{currentBalance} to %{resultingBalance}.
+Tienes {{sparks}} Sparks por reclamar antes de que se reinicien las misiones.
+Tipp hier für 50 % Rabatt auf Candle Premium – geht auf uns.
+Tipp hier für 50 % Rabatt auf Candle Premium – nur heute.
+Toca aquí para obtener 50% de descuento en Candle Premium solo hoy.
+Toca aquí para obtener 50% de descuento en Candle Premium, por nuestra cuenta.
+Tocca qui per il 50% di sconto su Candle Premium solo oggi.
+Tocca qui per il 50% di sconto su Candle Premium, offriamo noi.
+Tocmai ai oferit o lună gratuită de Candle Premium!
+Token limit exceeded
+Too many re-renders. React limits the number of renders to prevent an infinite loop.
+Top up Sparks, protect your streak, and power up your games.
+Toque aqui pra ganhar 50% de desconto no Candle Premium só hoje.
+Toque aqui pra ganhar 50% de desconto no Candle Premium, por nossa conta.
+Touche ici pour -50% sur Candle Premium aujourd'hui seulement.
+Touche ici pour -50% sur Candle Premium, c'est cadeau.
+Track your daily streak
+Treci la Premium pentru trei generări incluse pe săptămână sau generează acest set cu Sparks.
+Trimite Sparks către %{name}
+Try Free for %{count} Days
+Try Premium for free!
+Try free for {{trialDuration}}
+Tu Premium sigue igual. Mejor pásale el enlace a otra pareja.
+Tu as terminé le quiz ! Voici %{amount} Sparks pour fêter ça.
+Tu compra aún se está confirmando. Tus Sparks aparecerán automáticamente, espera unos instantes.
+Tu plan Premium se ha actualizado.
+Tägliche Sparks
+Téléchargez Candle avec mon lien d'invitation. Connectez-vous d'abord à votre partenaire et profitez d'un mois gratuit de Candle Premium !
+UPDATE affinity_streams SET status = 'opening', stream_id = NULL, capture_generation = NULL WHERE scope = ?
+UPDATE affinity_streams SET stream_id = ?, capture_generation = ?, expires_at = ?, status = 'open', next_sequence = ?, acknowledged_sequence = ? WHERE scope = ?
+Um ano de Premium,
+Um mês grátis de Candle Premium para você e seu par.
+Uma compra reembolsada removeu %{amount} Sparks. Como alguns Sparks já tinham sido usados, seu saldo atual é %{balance}.
+Uma ou mais compras reembolsadas deixaram seu saldo negativo. Os Sparks que você ganhar ou comprar farão o saldo voltar em direção a zero.
+Un achat remboursé a retiré %{amount} Sparks. Comme certains Sparks avaient déjà été utilisés, votre solde actuel est de %{balance}.
+Un acquisto rimborsato ha rimosso %{amount} Sparks. Poiché alcuni Sparks erano già stati usati, il tuo saldo attuale è %{balance}.
+Un an de Premium,
+Un anno di Premium,
+Un autre couple vous offre un mois gratuit de Candle Premium
+Un año de Premium,
+Un mes gratis de Candle Premium para ti y tu pareja.
+Un mese gratis di Candle Premium per te e il tuo partner.
+Un mois de plus de Candle Premium offert !
+Un mois gratuit de Candle Premium pour vous et votre partenaire.
+Un ou plusieurs achats remboursés ont rendu votre solde négatif. Les Sparks gagnés ou achetés le rapprocheront de nouveau de zéro.
+Un'altra coppia ti ha regalato un mese gratis di Candle Premium
+Una compra reembolsada eliminó %{amount} Sparks. Como algunos Sparks ya se habían usado, tu saldo actual es %{balance}.
+Una o más compras reembolsadas hicieron que tu saldo fuera negativo. Los Sparks que ganes o compres lo acercarán de nuevo a cero.
+Unlimited countdowns
+Unlimited daily questions and streaks
+Unlimited questions and categories
+Unlock a random challenge using Sparks
+Unlock all decks with Premium
+Unlock all games with Premium
+Unlock all questions with Premium
+Unlock unlimited countdowns
+Uno o più acquisti rimborsati hanno reso negativo il tuo saldo. Gli Sparks che guadagni o acquisti lo riporteranno verso lo zero.
+Upgrade
+Upgrade bestätigen
+Upgrade bestätigen ∙ {{formattedPrice}}
+Upgrade bevestigen
+Upgrade bevestigen ∙ {{formattedPrice}}
+Upgrade for three included generations each week, or generate this set with Sparks.
+Upgrade je abonnement
+Upgrade la Candle Premium
+Upgrade la Premium
+Upgrade the plugin and rebuild your app before relying on this setting.
+Upgrade to Candle Premium
+Upgrade to Premium
+Upgrade your subscription
+UpgradeConfirmPageBillingAddress
+UpgradeConfirmPageConfirmSchedule
+UpgradeConfirmPageConfirmUpgrade
+UpgradeConfirmPageConfirmUpgradeWithPrice
+UpgradeConfirmPageConfirming
+UpgradeConfirmPageEmail
+UpgradeConfirmPageOnFile
+UpgradeConfirmPagePaymentMethod
+UpgradeConfirmPageSubtitleDeferred
+UpgradeConfirmPageSubtitleImmediate
+UpgradeConfirmPageTitle
+UpgradeProductInfoCalculatedLater
+UpgradeProductInfoChangeSubscriptionTitle
+UpgradeProductInfoEstimatedAtNextRenewal
+UpgradeProductInfoTaxEstimated
+UpgradeProductInfoUpgradeSubscriptionTitle
+Upgradează
+Upgraden
+Usa il mio codice dopo esserti collegato al tuo partner per un mese GRATIS di Candle Premium!
+Use free version
+Use meu código depois de se conectarem e ganhe um mês GRÁTIS de Candle Premium!
+Use my code after pairing for a FREE month of Candle Premium!
+Use seus Sparks em power-ups para seus próprios jogos.
+Use seus Sparks na sequência de vocês.
+Utilisez mon code une fois connectés à votre partenaire pour un mois GRATUIT de Candle Premium !
+Vei păstra accesul Premium până la sfârșitul perioadei de facturare. Te așteptăm oricând să revii.
+Verbinden, um Sparks zu nutzen
+Verschenke einen Gratismonat Candle Premium an deine Freunde!
+Verschenke einen Gratismonat, erhalte einen Gratismonat Candle Premium
+Você criou sua primeira conexão! Aqui estão %{amount} Sparks para começar.
+Você ganhou %{amount} Sparks!
+Você já tem Premium
+Você recebeu {Amount} Sparks! ✨
+Você respondeu %{answeredTodayByUser} de %{dailyQuestionLimit} perguntas hoje.
+Você tem o Candle Premium
+Você tem {{sparks}} Sparks para resgatar antes de as missões reiniciarem.
+Você terminou o quiz! Aqui estão %{amount} Sparks para comemorar.
+Você usou suas três gerações incluídas. Gere outro conjunto com Sparks.
+Vocês dois têm Premium
+Vocês estão em %{rank}º lugar entre %{couples} no Candle!
+Vocês estão no Candle Premium!
+Vocês são o casal nº 1 entre %{couples} no Candle!
+Vogliamo che provi Candle Premium gratuitamente.
+Volevo solo provare Premium
+Votre Premium continue comme avant. Transmettez plutôt le lien à un autre couple.
+Votre achat est toujours en cours de confirmation. Vos Sparks apparaîtront automatiquement, veuillez patienter quelques instants.
+Votre forfait Premium a été mis à jour.
+Votre gel de série a été utilisé, mais votre série de %{streakCount} jours s'est tout de même terminée. Restaurez-la pour moitié moins de Sparks.
+Votre solde de Sparks a été ajusté
+Vous avez Candle Premium
+Vous avez atteint votre limite de rafraîchissement d'idées de rendez-vous pour cette semaine ! Veuillez attendre %{time} pour rafraîchir à nouveau.
+Vous avez atteint votre limite hebdomadaire de génération d'idées de rendez-vous.
+Vous avez atteint votre limite hebdomadaire de génération d'idées de rendez-vous. Passez à Premium pour plus de générations par semaine.
+Vous avez créé votre première connexion ! Voici %{amount} Sparks pour bien commencer.
+Vous avez déjà Premium
+Vous avez gagné %{amount} Sparks
+Vous avez gagné %{amount} Sparks !
+Vous avez reçu {Amount} Sparks ! ✨
+Vous avez répondu à %{answeredTodayByUser} questions sur %{dailyQuestionLimit} aujourd'hui.
+Vous avez tous les deux Premium
+Vous avez utilisé vos trois générations incluses. Générez une autre série avec des Sparks.
+Vous avez {{sparks}} Sparks à récupérer avant que les quêtes redémarrent.
+Vous faites partie du top %{percent} % des couples sur Candle !
+Vous garderez l’accès Premium jusqu’à la fin de votre période de facturation. Vous serez toujours le bienvenu.
+Vous venez d'offrir un mois gratuit de Candle Premium !
+Vous êtes le couple n°1 parmi %{couples} sur Candle !
+Vous êtes n°%{rank} parmi %{couples} sur Candle !
+Vous êtes sur Candle Premium !
+Vrem să încerci Candle Premium gratuit.
+Warum kündigst du Premium?
+We want you to try Candle Premium for free.
+Welcome to Candle Premium 💛
+Wenn du in den Abonnements gekündigt hast, bleibt Premium bis zum Ende deines Abrechnungszeitraums aktiv.
+Wenn ein In-App-Kauf erstattet wird, werden die dafür gutgeschriebenen Sparks entfernt. Wurden einige davon bereits verwendet, kann dein Guthaben negativ werden.
+We’d love another chance. Keep Premium and tell us what would make it better.
+What's your daily relationship check-in goal?
+When an in-app purchase is refunded, the Sparks granted by that purchase are removed. If some were already used, your balance may become negative.
+Why are you canceling Premium?
+Wiederherstellen (Sparks)
+Willkommen bei Candle Premium 💛
+Wir möchten, dass du Candle Premium kostenlos ausprobierst.
+Wir wünschen uns noch eine Chance. Behalte Premium und sag uns, was wir verbessern können.
+Wähle, wie viele Sparks du senden möchtest.
+X-Sentry-Rate-Limits
+Ya tienes Premium
+Ya usaste tus tres generaciones incluidas. Genera otro grupo con Sparks.
+You already have Premium
+You and your partner each earn Sparks for every couple who joins, with a bonus for the %{goal}th.
+You and your partner paired more than 7 days ago, so it can't start a free month. Thanks for checking it out.
+You both have Premium
+You can continue using Candle normally. Daily rewards and future Sparks purchases will increase your balance. Paid Sparks items and outgoing transfers remain unavailable until you have enough Sparks.
+You earned %{amount} Sparks
+You earned %{amount} Sparks!
+You finished the quiz! Here are %{amount} Sparks to celebrate.
+You get a free month too. Your months stack with each couple.
+You got a free month
+You just gifted a free month of Candle Premium!
+You just unlocked a free month 💛
+You made your first connection! Here's %{amount} Sparks to start you off.
+You need to be paired with a partner to buy, claim or use Sparks.
+You received {Amount} Sparks! ✨
+You still have a few hours to complete your daily challenge.
+You're already on premium.
+You're on Candle Premium
+You're on Candle Premium!
+You've answered %{answeredTodayByUser} out of %{dailyQuestionLimit} questions today.
+You've got {{sparks}} Sparks to claim before quests reset.
+You've reached your date idea refresh limit for this week! Please wait %{time} to refresh again.
+You've reached your weekly date idea refresh limit.
+You've reached your weekly date idea refresh limit. Upgrade to Premium for more generations per week.
+You've used your three included generations. Generate another set with Sparks.
+Your Premium keeps going as it is. Pass the link to another couple instead.
+Your Premium plan has been updated.
+Your Sparks balance was adjusted
+Your Streak Freeze was used, but your %{streakCount} day streak still ended. Restore it for half the usual Sparks.
+Your daily challenge is ready. Keep the connection going!
+Your daily challenge will now include two unique ways to connect every day, forever.
+Your free month has started
+Your free month is waiting
+Your free year is on
+Your free year is on 💛
+Your friend's invite just got you a free month of Candle Premium.
+Your pair looks incomplete. Try pairing again before sending a daily snap.
+Your partner used a gift from another couple. Your free month runs until %{date}.
+Your purchase is still being confirmed. Your Sparks will appear automatically, please wait a few moments.
+Your streak is about to end! You still have a few hours to finish your daily challenge.
+Your streak is about to end. You still have a few hours to finish your daily challenge!
+You’ll keep Premium access until your billing period ends. We’d love to have you back anytime.
+You’re #%{rank} of %{couples} on Candle!
+You’re in the top %{percent}% of couples on Candle!
+You’re the #1 couple out of %{couples} on Candle!
+Zkontrolujte své platební údaje a potvrďte upgrade
+[FEATURE FLAGS] Feature flags quota limit exceeded. Learn more about billing limits at https://posthog.com/docs/billing/limits-alerts
+__exceptionRateLimiterBucketSize
+__exceptionRateLimiterRefillRate
+_checkRateLimit
+_generation
+_iterableToArrayLimit
+_maxSpanLimit
+_onBucketRateLimited
+_prev_delimiters
+_queueGeneration
+_reportLimitDrops
+achievement-spark-
+acknowledgeStreakFreezeUses
+activity-serving-daily-mix-v2
+ai.generation_id
+allow_sparks
+apple_pay.free_trial
+applySpanLimits
+approuvé par plus de %{numCouples}+ couples
+art.memory.free
+art.memory.free_until_gc
+art.memory.free_until_oome
+attachSparksPill
+attemptGeneration
+availableFreezeCount
+awaitingDatePremium
+aws.dynamodb.limit
+benefitUnlimitedCountdowns
+benefitUnlimitedQuestions
+blocked_limit
+bond-spark-hero
+buildDailyPhotoWidgetData
+bundled_daily
+bundled_daily_eligibility_v1
+bundled_daily_v1_beta
+buySparks
+buySparksNote
+buy_sparks
+canClaimDaily
+canContinuePastDailyLimit
+canSkipDailyCard
+canStartDailyChallenge
+candle://(tabs)/(decks)?showDailyChallenge=true
+captureGeneration
+capture_generation
+car-speed-limiter
+catchUpForDaily
+claimDaily
+claimDailySparks
+closeAtLimit
+cloudflare.r2.request.delimiter
+cloudflare.workflow.retries.limit
+codeGenerationEnabled
+completeDailyChallenge
+components.banners.premium-banner.trialSubtitle
+components.banners.premium-banner.trialTitlePlural
+components.banners.premium-banner.trialTitleSingular
+components.banners.premium-banner.upgradeSubtitle
+components.banners.premium-banner.upgradeTitle
+components.cards.swipers.daily-swiper.describeAnImage
+components.cards.swipers.daily-swiper.skip
+components.cards.swipers.daily-swiper.swipeToSkip
+components.cards.swipers.daily-swiper.writeAnswer
+components.modals.referral-success-modal.featureDaily
+components.modals.referral-success-modal.monthFree
+components.modals.referral-success-modal.subtitlePremium
+components.modals.referral-success-modal.titlePremium
+components.modals.stripe-plan-modal.sevenDaysFree
+components.modals.stripe-plan-modal.tryForFree
+components.referral.referral-redemption-content.benefitUnlimitedCountdowns
+components.referral.referral-redemption-content.benefitUnlimitedQuestions
+components.referral.referral-redemption-content.oneMonthFree
+components.sparks.deck-unlock-sheet
+components.sparks.deck-unlock-sheet.premiumAction
+components.sparks.premium-game-spark-top-up-sheet.premiumAction
+components.sparks.spark-transaction-sheet
+components.sparks.spark-transaction-sheet.getMoreSparks
+components.streak.restore-streak-modal.restoreForFree
+components.streak.restore-streak-modal.restoreTitleFree
+components.streak.streak-freeze-saved-modal.closeAccessibilityLabel
+components.streak.streak-freeze-saved-modal.cta
+components.streak.streak-freeze-saved-modal.descMultiple
+components.streak.streak-freeze-saved-modal.descOne
+components.streak.streak-freeze-saved-modal.recoveryDiscountAccessibilityLabel
+components.streak.streak-freeze-saved-modal.recoveryDiscountCta
+components.streak.streak-freeze-saved-modal.recoveryDiscountDescMultiple
+components.streak.streak-freeze-saved-modal.recoveryDiscountDescOne
+components.streak.streak-freeze-saved-modal.recoveryDiscountNote
+components.streak.streak-freeze-saved-modal.recoveryDiscountTitle
+components.streak.streak-freeze-saved-modal.recoveryFreeCta
+components.streak.streak-freeze-saved-modal.recoveryFreeDesc
+components.streak.streak-freeze-saved-modal.recoveryFreeNote
+components.streak.streak-freeze-saved-modal.recoveryFreeTitle
+components.streak.streak-freeze-saved-modal.recoverySuccessCta
+components.streak.streak-freeze-saved-modal.recoverySuccessDesc
+components.streak.streak-freeze-saved-modal.remainingMany
+components.streak.streak-freeze-saved-modal.remainingOne
+components.streak.streak-freeze-saved-modal.restoring
+components.streak.streak-freeze-saved-modal.title
+components.ui.buttons.daily-snap-cell
+components.ui.buttons.premium-upgrade-button.description
+components.ui.buttons.premium-upgrade-button.heading
+components.ui.buttons.premium-upgrade-button.title
+components.ui.icons.premium-crown-icon
+components.ui.icons.premium-crown-icon.upgradeButton
+computeWindowedRenderLimits
+computeWindowedRenderLimits() should return range in-bounds
+consumeRateLimit
+continueDailyChallenge
+cookieUpgrade
+countsTowardDailyChallengeQuota
+countsTowardDailyLimit
+couples
+couplesJoined
+createOrganizationsLimit
+createStringifySafeWithLimits
+create_organizations_limit
+creditSparks
+crop-free
+crop_free
+cruelty-free
+cruelty_free
+currentSparks
+daily photo
+daily-affinity-v1
+daily-card-stage
+daily-challenge
+daily-challenge-modal
+daily-challenge-play
+daily-challenge-start
+daily-completion-button
+daily-goal
+daily-questions
+daily-reminder
+daily-snap-
+daily-snap-cell
+daily-snap-download
+daily-swiper
+daily.checkInDay
+daily:
+dailyAutoOpen
+dailyAutoOpenKey
+dailyCategoryAffinities
+dailyChallenge
+dailyChallengeButtonText
+dailyChallengeDay
+dailyChallengeModalTsx1
+dailyChallengesSection
+dailyComplete
+dailyCompleteDetail
+dailyDateIdeaCardTsx1
+dailyDateIdeaCardTsx2
+dailyDateIdeaCardTsx3
+dailyDateIdeaCardTsx4
+dailyDateIdeaCardTsx5
+dailyDateIdeaCardTsx6
+dailyDateIdeaCardTsx7
+dailyDeckSessionTsx1
+dailyDeckSessionTsx2
+dailyDeckSessionTsx3
+dailyDeckSessionTsx4
+dailyDesc
+dailyGoal
+dailyGoal.option
+dailyGoal.prompt
+dailyGoalBody
+dailyLimit
+dailyLimitPhase
+dailyMix
+dailyMoments
+dailyNext
+dailyNextIn
+dailyQuestionActions
+dailyQuestionCategoryAffinities
+dailyQuestionDisplays
+dailyQuestionLimit
+dailyQuestionSourceAffinities
+dailyQuestionSupply
+dailyQuestionTierAffinities
+dailyQuestionTypeAffinities
+dailyQuestions
+dailyQuestionsError
+dailyRankerDecision
+dailyRankerFeatureKey
+dailyRankerFeatureLookupKeys
+dailyReminder
+dailyReminderBody
+dailyReminderDesc
+dailyReminderTitle
+dailySnap
+dailySnap.category
+dailySnap.prompt
+dailySnapCameraSignal
+dailySnapErrorCode
+dailySnapFirst
+dailySnaps
+dailySourceAffinities
+dailyStatus
+dailySwiperTsx1
+dailySwiperTsx2
+dailySwiperTsx3
+dailySwiperTsx4
+dailySwiperTsx5
+dailySwiperTsx6
+dailySwiperTsx7
+dailySwiperTsx8
+dailyTierAffinities
+dailyTitle
+dailyTypeAffinities
+daily_
+daily_answer
+daily_challenge_completion
+daily_challenge_started
+daily_challenge_upsell
+daily_claim
+daily_completion_nudge_from_partner
+daily_decision
+daily_deck
+daily_deck_question_limit_reached
+daily_deck_questions_started
+daily_limit_reached
+daily_modal
+daily_no_score
+daily_order
+daily_order_created
+daily_photo_shared
+daily_photo_widget_tutorial
+daily_pool_exhausted
+daily_position:
+daily_reminder
+daily_ristic
+daily_seed
+daily_skip
+daily_snap
+daily_snap.answer
+daily_snap_camera
+daily_snap_camera_close
+daily_snap_cell
+daily_snap_photo
+daily_snap_question
+daily_snap_share
+daily_snap_upload
+daily_snap_upload_error
+daily_surface
+daily_surface_closed
+daily_swiper
+daily_with_score
+dailydelighticon
+dailysnapdefault
+date_generation
+date_idea_generation
+date_ideas_generation_failed
+dayWrapPremium
+deck-daily-completion-button
+deck-daily-limit-gate
+deck_daily_limit
+deepFreeze
+deepFreezeAndThrowOnMutationInDev
+delimiter
+delimiterPattern
+delimiters
+device.external_free_storage
+device.free_memory
+device.free_storage
+displayLimit
+doDailyChallenge
+eligibleForFreeTrial
+eligible_for_free_trial
+enableFreeze
+everyCoupleGetsAMonthAndSparks
+exceededDailyQuotaDevices
+exceededDailyQuotaUsers
+exceeded_daily_quota_devices
+exceeded_daily_quota_users
+exceptionRateLimiterBucketSize
+exceptionRateLimiterRefillRate
+excludeAnsweredDailySnaps
+expectedAttemptGeneration
+expectedRoundGeneration
+explorePremium
+featureDaily
+features.onboarding-v2.rewards.sparkTitle
+features.redesign.daily.continue
+features.redesign.daily.go
+features.redesign.daily.start
+features.redesign.emberTray.sparks.amount
+features.redesign.emberTray.sparks.bestValue
+features.redesign.emberTray.sparks.bestValuePack
+features.redesign.homeCards.limit
+features.redesign.homeCards.limit.exploreMore
+features.tabs.decks.components.daily-challenge-modal.photoChallengeTitle
+features.tabs.decks.components.decks-header.sparksAccessibilityLabel
+features.tabs.decks.components.free-questions-limit.explorePremium
+features.tabs.decks.components.free-questions-limit.momentsCloser
+features.tabs.decks.components.free-questions-limit.subText
+features.tabs.decks.components.free-questions-limit.useFreeVersion
+features.tabs.decks.screens.sparks-shop-page.
+features.tabs.decks.screens.sparks-shop-page.buy
+features.tabs.decks.screens.sparks-shop-page.buySparks
+features.tabs.decks.screens.sparks-shop-page.buySparksNote
+features.tabs.decks.screens.sparks-shop-page.cancel
+features.tabs.decks.screens.sparks-shop-page.chessHintsDesc
+features.tabs.decks.screens.sparks-shop-page.chessHintsTitle
+features.tabs.decks.screens.sparks-shop-page.discount50
+features.tabs.decks.screens.sparks-shop-page.done
+features.tabs.decks.screens.sparks-shop-page.explore
+features.tabs.decks.screens.sparks-shop-page.games
+features.tabs.decks.screens.sparks-shop-page.gamesNote
+features.tabs.decks.screens.sparks-shop-page.getPremium
+features.tabs.decks.screens.sparks-shop-page.insufficientSubtitle
+features.tabs.decks.screens.sparks-shop-page.insufficientTitle
+features.tabs.decks.screens.sparks-shop-page.introCta
+features.tabs.decks.screens.sparks-shop-page.introPoint1Desc
+features.tabs.decks.screens.sparks-shop-page.introPoint1Title
+features.tabs.decks.screens.sparks-shop-page.introPoint2Desc
+features.tabs.decks.screens.sparks-shop-page.introPoint2Title
+features.tabs.decks.screens.sparks-shop-page.introPoint3Desc
+features.tabs.decks.screens.sparks-shop-page.introPoint3Title
+features.tabs.decks.screens.sparks-shop-page.introSubtitle
+features.tabs.decks.screens.sparks-shop-page.introTitle
+features.tabs.decks.screens.sparks-shop-page.loveLetterHintsDesc
+features.tabs.decks.screens.sparks-shop-page.loveLetterHintsTitle
+features.tabs.decks.screens.sparks-shop-page.moreDesc
+features.tabs.decks.screens.sparks-shop-page.moreNote
+features.tabs.decks.screens.sparks-shop-page.moreTitle
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceAdjustmentDate
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceAppStore
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceCanContinue
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceContactSupport
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceCurrentBalance
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceExplanation
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceGooglePlay
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceGotIt
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceHowItWorks
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceMultiple
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceRefundAdjustment
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceSheetTitle
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceSingle
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceSparksValue
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceStore
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceSupportSubject
+features.tabs.decks.screens.sparks-shop-page.negativeBalanceTitle
+features.tabs.decks.screens.sparks-shop-page.offerPercentOff
+features.tabs.decks.screens.sparks-shop-page.offerRetry
+features.tabs.decks.screens.sparks-shop-page.partnerFallback
+features.tabs.decks.screens.sparks-shop-page.send
+features.tabs.decks.screens.sparks-shop-page.sendAccessibilityHint
+features.tabs.decks.screens.sparks-shop-page.sendAmountLabel
+features.tabs.decks.screens.sparks-shop-page.sendAvailable
+features.tabs.decks.screens.sparks-shop-page.sendCustomDesc
+features.tabs.decks.screens.sparks-shop-page.sendDesc
+features.tabs.decks.screens.sparks-shop-page.sendMinimum
+features.tabs.decks.screens.sparks-shop-page.sendTitle
+features.tabs.decks.screens.sparks-shop-page.sent
+features.tabs.decks.screens.sparks-shop-page.streakActiveLabel
+features.tabs.decks.screens.sparks-shop-page.streakFreezeDesc
+features.tabs.decks.screens.sparks-shop-page.streakFreezeTitle
+features.tabs.decks.screens.sparks-shop-page.streakRestoreDesc
+features.tabs.decks.screens.sparks-shop-page.streakRestoreTitle
+features.tabs.decks.screens.sparks-shop-page.streaks
+features.tabs.decks.screens.sparks-shop-page.streaksNote
+features.tabs.decks.screens.sparks-shop-page.title
+features.tabs.decks.screens.sparks-shop-page.unavailableTitle
+features.tabs.profile.screens.achievements-page.sparkRewardTitle
+features.tabs.profile.screens.dev-page.previewPremiumBanner
+file-delimited
+file-delimited-outline
+firstRunSinceUpgrade
+folder_limited
+formatSparksCountdown
+free-breakfast
+free-cancellation
+free-crown-button
+free-questions-limit
+freeLimitReached
+freeLimitSessionResolved
+freePhase
+freePlaysHint
+freeQuestionsLimitCardContainer
+freeQuestionsLimitTsx1
+freeQuestionsLimitTsx2
+freeTotalQuestionsLimit
+freeTrial
+freeTrialDays
+freeTrialEnabled
+freeTrialEndsAt
+freeTrialPeriod
+freeTrialPhase
+freeVersionText
+free_breakfast
+free_cancellation
+free_limit
+free_limit_card_last_seen_count
+free_questions_remaining_modal
+free_trial_days
+free_trial_enabled
+free_trial_ends_at
+freebsd
+freeze
+freezeDscOnSpan
+freezeEnabled
+freezeObjectInDev
+freezeOnBlur
+funOnly.dailyMoments
+function dailyDateIdeaCardTsx1(finished){const{isPreviewing,runOnJS,setPreviewUri}=this.__closure;if(finished&&!isPreviewing){runOnJS(setPreviewUri)(null);}}
+function dailyDateIdeaCardTsx2(){const{previewProgress}=this.__closure;return{opacity:0.4+0.55*previewProgress.value};}
+function dailyDateIdeaCardTsx3(){const{previewProgress}=this.__closure;return{opacity:1-previewProgress.value};}
+function dailyDateIdeaCardTsx4(){const{previewProgress}=this.__closure;return{opacity:previewProgress.value};}
+function dailyDateIdeaCardTsx5(){const{previewProgress}=this.__closure;return{opacity:1-previewProgress.value};}
+function dailyDateIdeaCardTsx6(){const{previewProgress}=this.__closure;return{opacity:previewProgress.value};}
+function dailyDateIdeaCardTsx7(){const{titleTranslateUp,previewProgress}=this.__closure;return{transform:[{translateY:-titleTranslateUp*previewProgress.value}]};}
+function dailyDeckSessionTsx1(){const{scheduleOnRN,done}=this.__closure;scheduleOnRN(done);}
+function dailyDeckSessionTsx3(){const{chrome}=this.__closure;return{opacity:chrome.get()};}
+function dailyDeckSessionTsx4(_,translationY){const{trackDrag}=this.__closure;trackDrag(translationY);}
+function dailySwiperTsx1(){const{skipTutorialProgress}=this.__closure;return{opacity:1-skipTutorialProgress.get()};}
+function dailySwiperTsx3(){const{interpolate,kbProgress,Extrapolation}=this.__closure;return{transform:[{scale:interpolate(kbProgress.value,[0,1],[1,0.9],Extrapolation.CLAMP)}]};}
+function dailySwiperTsx4(){const{interpolate,kbProgress,Extrapolation}=this.__closure;return{opacity:interpolate(kbProgress.value,[0,0.25],[1,0],Extrapolation.CLAMP)};}
+function dailySwiperTsx5(){return{opacity:1};}
+function freeQuestionsLimitTsx1(){const{opacity}=this.__closure;return{opacity:opacity.get()};}
+function freeQuestionsLimitTsx2(finished){const{scheduleOnRN,completeDismiss}=this.__closure;if(finished)scheduleOnRN(completeDismiss);}
+function getSparksListTsx1(finished){const{positionIndex,path}=this.__closure;if(finished){positionIndex.value=(positionIndex.value+1)%path.length;}}
+function limitCardMaterialTsx1(){const{drift,width}=this.__closure;return{transform:[{translateX:(drift.get()-0.5)*width*0.5}]};}
+function limitCardMaterialTsx2(finished){const{position}=this.__closure;if(finished){position.set({x:0.08+Math.random()*0.84,y:0.08+Math.random()*0.84});}}
+function reactNativeKeyboardController_indexTsx1(){const{freeze}=this.__closure;return typeof freeze==="boolean"?freeze:freeze.value;}
+function sparkRewardCelebrationTsx2(){const{titleReveal,interpolate}=this.__closure;return{opacity:titleReveal.get(),transform:[{translateY:interpolate(titleReveal.get(),[0,1],[8,0])}]};}
+function sparklesBackgroundTsx1(){const{opacity,scale}=this.__closure;return{opacity:opacity.get(),transform:[{scale:scale.get()}]};}
+function sparksBannerTsx1(){const{shine}=this.__closure;return{opacity:0.2+shine.get()*0.5,transform:[{scale:0.6+shine.get()*0.5}]};}
+function sparksIntroTsx1(){const{v}=this.__closure;return{opacity:0.2+v.value*0.5,transform:[{scale:0.6+v.value*0.5}]};}
+function sparksShopPageTsx1(){const{keyboard,spacing,bottomInset}=this.__closure;return{height:Math.max(0,-keyboard.height.value+spacing[4]-(bottomInset+spacing[5]))};}
+function staticQuestionCardTsx1(){const{shouldFreezeKeyboard}=this.__closure;shouldFreezeKeyboard.set(false);}
+generation
+generationErrorMessage
+generationErrorTitle
+generation_changed
+generation_failed
+generation_stopped
+generationsLeft
+generationsLeftPlural
+generationsLeftSingular
+generationsLeftText
+generationsLeftUpsell
+generationsLeftZeroPremium
+get deepFreezeAndThrowOnMutationInDev
+getDailyAffinityQuestion
+getDailyAnswerFollowUp
+getDailyCardCategory
+getDailyCardItemId
+getDailyCardItemType
+getDailyCardQuestionKey
+getDailyCardSource
+getDailyCardTier
+getDailyInteractionProps
+getDailyOrderCreatedProps
+getDailyQuestionLimit
+getDailySnapNotification
+getDailySpecialCards
+getFreeDiskStorageAsync
+getGenerationEntitlement
+getMoreSparks
+getMoreWithPremium
+getPendingStreakFreezeUses
+getPremium
+getSparks
+getSparksListTsx1
+getSparksListTsx2
+getStickyPushLimit
+giftAFreeMonth
+giftPremiumMonth
+handleExplorePremium
+handleRateLimitResponse
+hasEnoughSparks
+hasInsufficientSparks
+hasPendingGenerationSettings
+holdIfFree
+holdLimitMs
+holdLimitReached
+holdSparks
+home-daily-auto-open:
+hooks.use-generate-date-ideas.generationErrorMessage
+hooks.use-generate-date-ideas.generationErrorTitle
+howItWorksPremiumDescription
+imageGenerationStrategy
+imageGenerationViewStrategy
+image_generation
+includePremiumAction
+includedLimit
+included_generation_result
+insufficientSparks
+insufficient_sparks
+intro-spark-
+isDailyGame
+isDailyQuestionsLoading
+isDailySnapQuestion
+isDailySwiperNavigationBlocked
+isDailyTelemetryCard
+isDeckDailyLimitCapped
+isDeckUnlimited
+isFreeLimitReached
+isFreeQuestionsLimitReached
+isFreeTrial
+isInsufficientSparksError
+isLimitItem
+isLimitStatus
+isPlanUpgradePossible
+isPremium
+isRateLimited
+isUnlimited
+isUnlockingWithSparks
+isUserPremium
+is_free_trial
+is_plan_upgrade_possible
+is_premium
+jsHeapSizeLimit
+keepPremium
+keep_premium
+landSparks
+lastDailyChallengeSnapSentAt
+lastFreeRestoreDate
+lastSeenFreeLimitCount
+last_daily_completion_nudge_time
+limit-dots
+limit-dots-fade
+limit-dots-mask
+limit-explore-more
+limit:bonusRound
+limit:dayWrap
+limit:inviteGift
+limitCardMaterialTsx1
+limitCardMaterialTsx2
+limitCardMaterialTsx3
+limitState
+limited
+limitedTime
+limitedTimeEnd
+limitedTimeStart
+limiting
+limitsNavigationsToAppBoundDomains
+lineLimit
+loadDailyPhotoWidgetData
+loadDailyQuestions
+markHeldWithFreeze
+maxArrayLimit
+maxObjectKeysLimit
+maxSpanLimit
+maxStringLimit
+monthFree
+mutationBreadcrumbLimit
+mutationLimit
+negativeBalanceSparksValue
+nextDailyClaimAt
+numberToDelimited
+onDailySurfaceOpened
+onOpenDailyChallenge
+onPremiumPress
+onPremiumTransition
+onSparksCenter
+onSparksPress
+onboarding-spark-hero
+oneMonthFree
+onupgradeneeded
+openingGeneration
+options.delimiterPattern must be a global regular expression; received 
+or wait for the next free challenge in %{time}
+pairOrGenerationChanged
+paySparks
+planNames.premium
+playWithSparks
+plus de %{value} couples
+premium
+premium-banner
+premium-crown-icon
+premium-game-spark-top-up-sheet
+premium-header
+premium-intro
+premium-upgrade-button
+premium-welcomed:
+premium:
+premiumAction
+premiumActionLabel
+premiumBanner
+premiumButton
+premiumBypass
+premiumContent
+premiumCrownIconTsx1
+premiumDescription
+premiumEnd
+premiumFace
+premiumFactAgeSeconds
+premiumGameSession
+premiumHeader
+premiumHint
+premiumLink
+premiumLinkText
+premiumPreviewSubtitle
+premiumPreviewTitle
+premiumStart
+premiumSubtitle
+premiumText
+premiumTile
+premiumTitle
+premiumWelcome
+premiumWelcomeDetail
+premium_cta_pressed
+premium_deck
+premium_game
+premium_generation_effect_waiting
+premium_generation_result
+premium_generation_started
+premium_limit
+premium_paywall_dismissed
+premium_paywall_requested
+premium_purchase_succeeded
+premium_question
+premiumbanner
+prepareDailyCardForInteraction
+prepareDailyQuestions
+previewPremiumBanner
+processDelimiters
+product_info.free_trial_duration
+product_info.price_after_free_trial
+production-quantity-limits
+production_quantity_limits
+pulseSparks
+question_limit
+quotaLimited
+quota_limited
+rankDailyCards
+rateLimitMessage
+rateLimitTitle
+rateLimits
+rate_limit
+rate_limit_exceeded
+ratelimit_backoff
+rc_099_sparks_80
+rc_499_sparks_500
+rc_999_sparks_1200
+reconcileStreakFreezes
+recoveryFree
+recoveryFreeCta
+recoveryFreeDesc
+recoveryFreeNote
+recoveryFreeTitle
+recoveryFreezeCount
+referralSparks
+referral_redeemed_to_referrer_on_free
+referral_redeemed_to_referrer_on_premium
+refreshDailyReminderNotification
+refreshLimitMessage
+refreshLimitMessageFree
+refreshLimitMessagePremium
+refreshLimitOk
+refreshLimitTitle
+refreshLimitUpgrade
+refreshLimitWait
+refresh_limit
+releaseSparks
+remainingFreezes
+renderFreeQuestionsLimitCard
+requires Sparks
+requiresPremium
+requiresSparksForNewGame
+resolveExceptionRateLimiterConfig
+restoreForFree
+restoreSparks
+restoreTitleFree
+retryDailyQuestions
+rewardSparks
+roundGeneration
+rowDaily
+scheduleDailyReminderNotification
+scopeGeneration
+search_hands_free
+sendDailySnap
+sendRateLimitedNotificationToPartner
+setHideFreeLimitCard
+sevenDaysFree
+shouldFreeze
+shouldFreezeKeyboard
+shouldShowDailyCardControls
+shouldShowFreeLimitCardAtSessionStart
+shouldTrackDailySwiperImpressions
+shouldWaitForFreeLimitSessionResolution
+showDailyChallenge
+showDailyClaim
+showDailyCompleteBanner
+showPremium
+showPremiumBanner
+showRefreshLimitModal
+signature-freehand
+skipLimit
+smoke-free
+smoke_free
+spark-balance-presentation:
+spark-pack-purchase-spinner
+spark-plump
+spark-reward-
+spark-reward-hero
+spark-soft
+spark-transaction-panel
+spark-transaction-premium-action
+spark-transaction-sheet
+spark-transaction-sparks-action
+sparkAction
+sparkActionContent
+sparkActionLabel
+sparkAmount
+sparkBalance
+sparkBalancePulseTrigger
+sparkBody
+sparkBurstTsx1
+sparkCaret
+sparkCloseButton
+sparkCost
+sparkCountAnimationDurationMs
+sparkGenerationAction
+sparkGenerationMessageFree
+sparkGenerationMessagePremium
+sparkGenerationReset
+sparkGenerationTitle
+sparkHeroAnchor
+sparkImage
+sparkIsPrimary
+sparkLetter
+sparkLetterInput
+sparkLink
+sparkLinkContent
+sparkLinkText
+sparkModalContent
+sparkModalFrame
+sparkModalOverlay
+sparkModalOverlayAboveKeyboard
+sparkModalVisible
+sparkOffers
+sparkPackSku
+sparkPill
+sparkPillText
+sparkPrompt
+sparkRewardAmount
+sparkRewardCelebrationTsx1
+sparkRewardCelebrationTsx2
+sparkRewardCollected
+sparkRewardIcon
+sparkRewardTitle
+sparkRewardValue
+sparkTarget
+sparkTile
+sparkTileInput
+sparkTileWrapper
+sparkTitle
+sparkUnlockStartContainer
+sparkVisual
+spark_action_missing_pending_settings
+spark_amount
+spark_cost
+spark_cta_pressed
+spark_generation_result
+spark_generation_started
+spark_offer_pending:
+spark_pack_sku
+spark_sheet_action_close
+spark_sheet_dismissed
+spark_sheet_requested
+spark_shortfall
+sparkchest
+sparkchestflipped
+sparkcoins
+sparkicon
+sparkle
+sparkle1Opacity
+sparkle1Scale
+sparkle1TranslateX
+sparkle1TranslateY
+sparkle1X
+sparkle1Y
+sparkle2Opacity
+sparkle2Scale
+sparkle2TranslateX
+sparkle2TranslateY
+sparkle2X
+sparkle2Y
+sparkleBackground
+sparkleTilePositions
+sparkleVisible
+sparkle_bg
+sparkles
+sparkles-outline
+sparkles-sharp
+sparklesBackgroundTsx1
+sparklesContainer
+sparklesbackground
+sparklesicon
+sparks
+sparks-intro-1.8.3
+sparks-reward
+sparks-shop
+sparks-shop-page
+sparksAccessibilityLabel
+sparksAmount
+sparksBannerTsx1
+sparksCap
+sparksIcon
+sparksInner
+sparksIntroInfoModal
+sparksIntroTsx1
+sparksLeftBody
+sparksLeftTitle
+sparksPrice
+sparksReward
+sparksShopPageTsx1
+sparksText
+sparksTouchable
+sparks_1200
+sparks_500
+sparks_80
+sparks_prompt
+sparks_received
+sparks_shop_explore
+sparksintro
+sparkstack
+spendForPremiumGameSession
+spendForStreakFreeze
+spendForStreakFreezeRecovery
+stackTraceLimit
+startDailyCardAction
+startDailyChallenge
+startDailyChallengeButton
+startDailyChallengeSubtext
+stepSparks
+streak-freeze-modal-content
+streak-freeze-recovery
+streak-freeze-saved
+streak-freeze-saved-modal
+streakFreeze
+streakFreezeBundleDesc
+streakFreezeBundleTitle
+streakFreezeDesc
+streakFreezeRecovery
+streakFreezeTitle
+streakFreezeUseIds
+streakFreezes
+streakSparks
+streak_freeze
+streakfreeze
+strokeMiterlimit
+subtitlePremium
+summarizeDailyRankerDecision
+the live-span limit (
+titleNonPremium
+titlePremium
+toDailyRankerInputCard
+totalDueAfterFreeTrial
+total_due_after_free_trial
+trackDailyDeckProgress
+trackDailyProgress
+transactionLimits
+trusted by over %{numCouples}+ couples
+tryForFree
+tryFree
+tryPremiumFree
+underLimit
+unfreeze
+unlockAllWithPremium
+updateDailyPhotoWidgetAndroid
+updateRateLimits
+upgrade
+upgrade-confirm
+upgradeButton
+upgradeSubtext
+upgradeSubtitle
+upgradeTitle
+upgrade_confirm_page.billing_address
+upgrade_confirm_page.confirm_schedule
+upgrade_confirm_page.confirm_upgrade
+upgrade_confirm_page.confirm_upgrade_with_price
+upgrade_confirm_page.confirming
+upgrade_confirm_page.email
+upgrade_confirm_page.on_file
+upgrade_confirm_page.payment_method
+upgrade_confirm_page.subtitle_deferred
+upgrade_confirm_page.subtitle_immediate
+upgrade_confirm_page.title
+upgrade_product_info.calculated_later
+upgrade_product_info.change_subscription_title
+upgrade_product_info.estimated_at_next_renewal
+upgrade_product_info.tax_estimated
+upgrade_product_info.upgrade_subscription_title
+url(#limit-dots)
+url(#limit-dots-fade)
+url(#limit-dots-mask)
+useDailyAutoOpen
+useDailyInteractionTracking
+useDailyPhotoWidgetSync
+useDailyQuestionAvailability
+useDailyQuestionClient
+useDailyQuestions
+useDailyQuestionsStore
+useFreeTrial
+useFreeVersion
+useMoveGeneration
+usePremiumWelcome
+useSendDailySnap
+useSharedPremium
+useSparksIntroStore
+userHasReachedDailyLimit
+utils.notifications.dailyReminderBody
+utils.notifications.dailyReminderTitle
+vape-free
+vape_free
+wakeGeneration
+widget_DailyPhotoMedium_height
+widget_DailyPhotoMedium_width
+widget_lastDailyChallengeSnapSentAt
+withFreeze
+workspace-premium
+workspace_premium
+x-sentry-rate-limits
+yourSparks
+{{count}} generation left this week.
+{{count}} generations left this week.
+¡Acabas de regalar un mes gratis de Candle Premium!
+¡Creaste tu primera conexión! Aquí tienes %{amount} Sparks para empezar.
+¡Disfruta del doble de preguntas diarias con Candle Premium!
+¡Están en el puesto #%{rank} entre %{couples} en Candle!
+¡Ganaste %{amount} Sparks!
+¡Invita a %{count} parejas y consigue un año gratis de Candle Premium!
+¡Prueba Premium gratis!
+¡Recibiste {Amount} Sparks! ✨
+¡Regala un mes gratis de Candle Premium a tus amigos!
+¡Son la pareja #1 entre %{couples} en Candle!
+¡Terminaste el cuestionario! Aquí tienes %{amount} Sparks para celebrarlo.
+¡Un mes extra de Candle Premium de nuestra parte!
+¡Usa mi código después de conectarte con tu pareja y obtén un mes GRATIS de Candle Premium!
+¡Ya tienes Candle Premium!
+¿Por qué cancelas Premium?
+À %{count} couples, vous recevez un an de Premium.
+À propos des Sparks
+În mod normal 300 Sparks.
+Încearcă Premium gratuit!
+Înghețarea seriei a fost folosită, dar seria ta de %{streakCount} zile s-a încheiat. Restaureaz-o pentru jumătate din numărul obișnuit de Sparks.
+Întrebări zilnice și serii nelimitate
+Întrebări și categorii nelimitate
+Öffne die Abonnementeinstellungen im App Store oder bei Google Play, um Premium zu verwalten.
+Öffnet eine Bestätigung, in der du die Anzahl der Sparks auswählen kannst.
+Über Sparks
+Überprüfen Sie Ihre Zahlungsdetails und bestätigen Sie das Upgrade
+Баннер приветствия Premium
+Бесплатный месяц Candle Premium для вас и вашего партнёра.
+Ваш Premium остаётся как есть. Лучше передайте ссылку другой паре.
+Ваш баланс Sparks был скорректирован
+Ваш план Premium обновлён.
+Вдвое больше ежедневных вопросов с Candle Premium!
+Восстановить (Sparks)
+Восстановить серию за %{count} Sparks
+Вы заработали %{amount} Sparks!
+Вы использовали три включённые генерации. Создайте ещё один набор за Sparks.
+Вы на %{rank}-м месте из %{couples} в Candle!
+Вы получили %{amount} Sparks
+Вы получили {Amount} Sparks! ✨
+Вы создали первую связь! Вот %{amount} Sparks для начала.
+Вы только что подарили бесплатный месяц Candle Premium!
+Вы — пара №1 из %{couples} в Candle!
+Выберите, сколько Sparks отправить.
+Год Premium
+Дайте нам ещё один шанс. Оставьте Premium и расскажите, что мы можем улучшить.
+Дарим тебе дополнительный месяц Candle Premium!
+Добро пожаловать в Candle Premium 💛
+Доступ к Premium до %{date}
+Доступ к Premium сохранится до конца расчётного периода. Будем рады вашему возвращению в любое время.
+Другая пара дарит вам бесплатный месяц Candle Premium
+Ежедневные Sparks
+Если вы отменили подписку в настройках, Premium останется активным до конца расчётного периода.
+Заберите бесплатные Sparks
+Заберите бесплатные Sparks на сегодня.
+Знакомьтесь: Sparks
+Используйте мой код после создания пары и получите БЕСПЛАТНЫЙ месяц Candle Premium!
+Когда наберётся %{count} пар, вы получите год Premium.
+Корректировка возврата Sparks
+Кто-то воспользовался твоим приглашением и тоже получил Premium
+Мы хотим, чтобы вы попробовали Candle Premium бесплатно.
+Нажми сюда, чтобы получить скидку 50% на Candle Premium — за наш счёт.
+Нажми сюда, чтобы получить скидку 50% на Candle Premium — только сегодня.
+Не оставляйте Sparks
+Недостаточно Sparks
+О Sparks
+Обычно 300 Sparks.
+Ознакомиться с Candle Premium
+Оставить Premium
+Оставить Premium за %{price} в год
+Оставить Premium со скидкой %{discount}%
+Оставьте Premium и всё, что вам нравится в Candle.
+Откройте все вопросы с Premium
+Откройте настройки подписок в App Store или Google Play, чтобы управлять Premium.
+Откройте случайное задание за Sparks
+Открывает окно подтверждения, где можно выбрать количество Sparks.
+Открыть все игры с Premium
+Открыть все колоды с Premium
+Оформите Premium, чтобы получать три генерации в неделю, или создайте этот набор за Sparks.
+Перейти на Candle Premium
+Перейти на Premium
+По вашему приглашению присоединились пять пар. Candle Premium — бесплатно на целый год.
+Подарите Sparks из своего кошелька
+Подарите друзьям бесплатный месяц Candle Premium!
+Подарите месяц бесплатно и получите месяц Candle Premium в подарок
+Покупайте за Sparks, чтобы защитить вашу общую серию.
+Покупка ещё подтверждается. Sparks появятся автоматически, подождите несколько секунд.
+Получено %{amount} Sparks
+Получи 100 Sparks за первое прохождение теста. Повторное прохождение не приносит Sparks.
+Получи Candle Premium бесплатно
+Получите Candle Premium
+Получите больше Sparks, чтобы купить этот товар.
+Получить Candle Premium
+Получить Sparks
+Получить больше Sparks
+Получить больше с Premium.
+Пополняйте Sparks, защищайте серию и усиливайте свои игры.
+Попробуйте Premium бесплатно!
+Похоже, вы уже оформили подписку на Candle Premium, возможно, под другой учетной записью.
+Почему вы отменяете Premium?
+Пригласите %{count} пар и получите год Candle Premium бесплатно!
+Приглашение от друга подарило тебе бесплатный месяц Candle Premium.
+Присоединились %{count} пар. Premium бесплатен для вас и вашего партнёра до %{date}.
+Пробный период Candle Premium: осталось %{count} дней
+Пробный период Candle Premium: остался 1 день
+Сегодня вы ответили на %{answeredTodayByUser} из %{dailyQuestionLimit} вопросов.
+Скачайте Candle по моей ссылке-приглашению. Сначала создайте пару и получите бесплатный месяц Candle Premium!
+Следующие бесплатные Sparks завтра
+Сначала заберите, купите или получите больше Sparks.
+Тест пройден! Вот %{amount} Sparks в честь этого.
+Тратьте Sparks на вашу общую серию.
+Тратьте Sparks на усиления в своих играх.
+У вас Candle Premium
+У вас Candle Premium!
+У вас обоих Premium
+У вас уже есть Premium
+У каждого из вас свой баланс. Зарабатывайте Sparks, сохраняя общую серию.
+У каждого из вас свой кошелёк Sparks.
+Функции Premium не показались мне полезными
+Хотелось просто попробовать Premium
+Эта покупка добавит %{amount} Sparks и восстановит баланс до 0.
+Эта покупка добавит %{amount} Sparks. Ваш баланс изменится с %{currentBalance} на %{resultingBalance}.
+Этот набор Sparks пока недоступен.
+أحد استخدم دعوتك وحصل على Premium بعد
+أدت عملية شراء مستردة إلى إزالة %{amount} Sparks. وبما أن بعض Sparks كانت قد استُخدمت بالفعل، أصبح رصيدك الحالي %{balance}.
+أردت فقط تجربة Premium
+أرسل لك ثنائي آخر شهرًا مجانيًا من Candle Premium
+أكملت الاختبار! إليك %{amount} Sparks للاحتفال.
+أنت مشترك في Candle Premium
+أنتم الآن على Candle Premium!
+أنتما الثنائي رقم 1 من بين %{couples} على Candle!
+أنتما في المركز %{rank} من بين %{couples} على Candle!
+أنشأت أول تواصل بينكما! إليك %{amount} Sparks لتبدأ بها.
+أنفق Sparks على السلسلة المشتركة بينكما.
+أنفق Sparks على معززات لألعابك الخاصة.
+أهدِ أصدقاءك شهراً مجانياً من Candle Premium!
+أهدِ شهراً مجانياً، واحصل على شهر مجاني من Candle Premium
+أهدِه Sparks من محفظتك
+أهلاً فيك في Candle Premium 💛
+إذا ألغيت من الاشتراكات، فسيظل Premium نشطًا حتى نهاية فترة الفوترة.
+إرسال Sparks إلى %{name}
+إكمال الاختبار لأول مرة يمنحك 100 Sparks. إعادة الاختبار لا تمنح Sparks.
+اجمع Sparks المجانية لهذا اليوم.
+احتفظ بـ Premium وكل ما تحبه في Candle.
+احصل على Candle Premium
+احصل على Candle Premium مجاناً
+احصل على Sparks
+احصل على Sparks المجانية
+احصل على المزيد مع Premium.
+احصل على المزيد من Sparks لشراء هذا العنصر.
+اختر عدد Sparks التي تريد إرسالها.
+ادعُ %{count} ثنائيات لتحصل على سنة مجانية من Candle Premium!
+استخدم رمزي بعد الاقتران بشريكك لتحصل على شهر مجاني من Candle Premium!
+استعادة (Sparks)
+استعادة السلسلة مقابل %{count} Sparks
+استكشف Candle Premium
+استلم أو اشترِ أو تلقَّ المزيد من Sparks أولًا.
+استمتع بضعف الأسئلة اليومية مع Candle Premium!
+اشترِها بـ Sparks لحماية السلسلة المشتركة بينكما.
+اشحن Sparks، واحمِ سلسلتك، وعزّز ألعابك.
+اضغط هنا وخذ خصم 50% على Candle Premium بس اليوم.
+اضغط هنا وخذ خصم 50% على Candle Premium، على حسابنا.
+افتح إعدادات الاشتراكات في App Store أو Google Play لإدارة Premium.
+افتح تحدياً عشوائياً باستخدام Sparks
+افتح جميع الأسئلة مع Premium
+افتح جميع الألعاب باستخدام Premium
+الاحتفاظ بـ Premium
+الاحتفاظ بـ Premium بخصم %{discount}٪
+الاحتفاظ بـ Premium مقابل %{price} سنويًا
+الترقية إلى Candle Premium
+الترقية إلى Premium
+الحصول على المزيد من Sparks
+السعر المعتاد 300 Sparks.
+انضم خمسة أزواج عبر دعوتك. Candle Premium مجاني لكما لمدة عام.
+انضمّ %{count} ثنائيات. Premium مجاني لك ولشريكك حتى %{date}.
+تجربة Candle Premium: %{count} أيام متبقية
+تجربة Candle Premium: يوم واحد متبقي
+تضيف عملية الشراء هذه %{amount} Sparks وستعيد رصيدك إلى 0.
+تضيف عملية الشراء هذه %{amount} Sparks. سيتغير رصيدك من %{currentBalance} إلى %{resultingBalance}.
+تعديل استرداد Sparks
+تعرّف على Sparks
+تم استخدام %{count} من مجمّدات السلسلة، لكن سلسلة %{streakCount} يومًا انتهت رغم ذلك. استعدها بنصف عدد Sparks المعتاد.
+تم استخدام مجمّد السلسلة، لكن سلسلة %{streakCount} يومًا انتهت رغم ذلك. استعدها بنصف عدد Sparks المعتاد.
+تم تحديث خطة Premium الخاصة بك.
+تم تعديل رصيد Sparks الخاص بك
+جرّب Premium مجاناً!
+حزمة Sparks هذه غير متاحة بعد.
+حصلت على %{amount} Sparks
+حمّل Candle عبر رابط دعوتي. اقترنا أولًا واحصلا على شهر مجاني من Candle Premium!
+حول Sparks
+دعوة صديقك(تك) أعطتك شهر مجاني من Candle Premium.
+ربحت %{amount} Sparks!
+رقِّ إلى Premium للحصول على ثلاث عمليات إنشاء أسبوعياً، أو أنشئ هذه المجموعة باستخدام Sparks.
+سنة من Premium
+سنة واحدة من Premium
+سيبقى لديك وصول إلى Premium حتى نهاية فترة الفوترة. يسعدنا أن تعود في أي وقت.
+شهر مجاني من Candle Premium لك ولشريكك.
+عند %{count} ثنائيات، تحصل على سنة من Premium.
+فتح كل الحزم باستخدام Premium
+لا تترك Sparks خلفك
+لا تزال عملية الشراء قيد التأكيد. ستظهر Sparks تلقائيًا، يُرجى الانتظار لبضع لحظات.
+لافتة الترحيب بـ Premium
+لديك Premium بالفعل
+لديك {{sparks}} Sparks لتستلمها قبل أن تتجدد المهام.
+لديكما Premium الآن
+لقد أجبت على %{answeredTodayByUser} من أصل %{dailyQuestionLimit} سؤالاً اليوم.
+لقد استخدمت عمليات الإنشاء الثلاث المضمنة. أنشئ مجموعة أخرى باستخدام Sparks.
+لقد تلقيت {Amount} Sparks! ✨
+لقد ربحت %{amount} Sparks
+لقد قدّمت هدية شهر مجاني من Candle Premium!
+لقد وصلت إلى حدك الأسبوعي لتوليد أفكار المواعيد. قم بالترقية إلى Premium لمزيد من عمليات التوليد في الأسبوع.
+لكل شريك محفظة Sparks خاصة به.
+لم أجد مزايا Premium مفيدة
+لماذا تلغي Premium؟
+نأسف لأن Premium لم يعمل بسلاسة. يعمل فريقنا على حل المشكلة، احتفظ بـ Premium حتى نصلحها.
+نريدك أن تجرب Candle Premium مجاناً.
+نود فرصة أخرى. احتفظ بـ Premium وأخبرنا كيف يمكننا تحسينه.
+هذا شهر إضافي من Candle Premium هدية منّا!
+يبدو أنك قد اشتركت بالفعل في Candle Premium، ربما من خلال حساب مختلف. 
+يتوفر Premium حتى %{date}
+يستغرق الأمر وقتًا أطول من المتوقع. أعد فتح Candle بعد بضع دقائق، أو تواصل مع الدعم إذا لم تظهر Sparks.
+يستمر Premium الخاص بك كما هو. شارك الرابط مع ثنائي آخر بدلًا من ذلك.
+يفتح نافذة تأكيد يمكنك فيها اختيار عدد Sparks المراد إرسالها.
+• New puzzle daily at midnight PST
+あなたとパートナーに、Candle Premiumが1か月無料。
+あなたの招待で5組のカップルが参加しました。Candle Premiumが1年間無料です。
+ほかのカップルからCandle Premium 1か月無料が届きました
+クエストがリセットされる前に{{sparks}}スパークを受け取ろう。
+ペアリング後に私のコードを使うと、Candle Premiumが1か月無料に！
+一年 Premium，
+一笔已退款的购买扣除了 %{amount} Sparks。由于部分 Sparks 已被使用，你当前的余额为 %{balance}。
+一笔或多笔购买退款后，你的余额变成了负数。你获得或购买的 Sparks 会让余额逐步回到零。
+为什么要取消 Premium？
+今日は%{dailyQuestionLimit}問中%{answeredTodayByUser}問に回答しました。
+从你的钱包赠送 Sparks
+以每年 %{price} 保留 Premium
+任务重置前，你还有 {{sparks}} Sparks 可以领取。
+你今天已回答 %{answeredTodayByUser} / %{dailyQuestionLimit} 个问题。
+你仍可正常使用 Candle。每日奖励和之后购买的 Sparks 会增加你的余额。在拥有足够的 Sparks 之前，付费 Sparks 道具和转出功能将不可用。
+你们俩都有 Premium 了
+你们各自拥有独立的 Sparks 钱包。
+你们在 Candle %{couples}中排第 %{rank} 名！
+你们是 Candle %{couples}中的第 1 名！
+你刚刚赠送了 1 个月的 Candle Premium 免费体验！
+你和伴侣现在都可使用 Premium。
+你完成了测验！送你%{amount} Sparks，一起庆祝吧。
+你完成了第一次互动！送你 %{amount} Sparks 开启旅程。
+你已开通 Candle Premium！
+你已用完三次包含的生成。可使用 Sparks 再生成一组。
+你已经有 Premium 了
+你已达到本周的约会创意刷新限制。升级到 Premium，每周可获得更多次生成。
+你收到了 {Amount} Sparks！✨
+你朋友的邀请给你带来了一个月免费的 Candle Premium。
+你的 Premium 不受影响。把链接转给其他情侣吧。
+你的 Premium 方案已更新。
+你的 Sparks 余额已调整
+你的购买仍在确认中。Sparks 会自动到账，请稍候片刻。
+你获得了 %{amount} Sparks
+你获得了 %{amount} Sparks！
+使用 Premium 解锁所有卡组
+使用 Premium 解锁所有游戏
+使用 Sparks 解锁一个随机挑战
+使用%{count} Sparks 恢复连续记录
+保留 Premium
+保留 Premium — 优惠 %{discount}%
+保留 Premium，继续享受你喜爱的 Candle 功能。
+充值 Sparks，守护连胜，为游戏加成。
+免费获得 Candle Premium
+免费试用 Candle Premium 吧！
+免费试用 Premium！
+关于Sparks
+别落下你的 Sparks
+升级 Premium 每周可享三次生成，或使用 Sparks 生成这一组。
+升级 Premium 获得更多。
+升级到 Candle Premium
+原价 300 Sparks。
+另一对情侣送你一个月免费 Candle Premium
+在当前计费周期结束前，你仍可使用 Premium。欢迎随时回来。
+处理时间比预期更长。请几分钟后重新打开 Candle；如果 Sparks 仍未到账，请联系支持。
+如果你已在订阅中取消，Premium 将保持有效直至当前计费周期结束。
+将你的邀请码分享给好友。当他们与伴侣配对并输入你的邀请码时，他们将获得 1 个月免费 Premium！
+将你的邀请码分享给好友。当他们与伴侣配对并输入你的邀请码时，你们双方都将获得 1 个月免费 Premium！
+已使用%{count}个连续记录冻结，但你的%{streakCount}天连续记录仍然中断了。现在可用平时一半的 Sparks 恢复。
+已使用连续记录冻结，但你的%{streakCount}天连续记录仍然中断了。现在可用平时一半的 Sparks 恢复。
+已有 %{count} 对情侣加入。%{date} 前，你和伴侣可免费使用 Premium。
+已有五对情侣通过你的邀请加入。Candle Premium 一年免费。
+已获得%{amount} Sparks
+希望你能再给我们一次机会。保留 Premium，并告诉我们如何做得更好。
+应用内购买退款后，该笔购买赠送的 Sparks 会被扣除。如果部分 Sparks 已经使用，你的余额可能会变成负数。
+很抱歉 Premium 没有顺畅运行。我们的团队正在处理，请在我们修复期间保留 Premium。
+恢复（Sparks）
+您正在使用 Candle Premium
+我只是想试用 Premium
+我觉得 Premium 功能没有价值
+打开确认窗口，你可以选择要发送的 Sparks 数量。
+把 Sparks 花在你们共同的连胜上。
+把 Sparks 花在你自己游戏的加成上。
+探索 Candle Premium
+有人使用了你的邀请，现在也有 Premium 了
+本次购买会增加 %{amount} Sparks。你的余额将从 %{currentBalance} 变为 %{resultingBalance}。
+本次购买会增加 %{amount} Sparks，并将你的余额恢复为 0。
+欢迎来到 Candle Premium 💛
+此 Sparks 礼包暂不可用。
+每日 Sparks
+满 %{count} 对情侣，你将获得一年 Premium。
+点击这里，Candle Premium 五折，我们请客。
+点击这里，今天限定 Candle Premium 五折。
+用 Sparks 购买，守护你们共同的连胜。
+用Premium解锁所有问题
+用我的邀请链接下载 Candle。先完成配对，即可免费获得一个月的 Candle Premium！
+看起来你已经订阅了 Candle Premium，可能是用的其他账号。
+私の招待リンクからCandleを始めてね。先にペアリングすると、Candle Premiumが1か月無料になるよ！
+给%{name}送 Sparks
+自己的 Sparks 自己花
+获取 Candle Premium
+获取 Sparks
+获取更多 Sparks
+获取更多 Sparks 来购买此商品。
+认识 Sparks
+请先领取、购买或接收更多 Sparks。
+请打开 App Store 或 Google Play 的订阅设置来管理 Premium。
+赠送好友一个月免费 Candle Premium
+送你一个月的 Candle Premium！
+送出一个月免费 Candle Premium，同时自己也可获赠一个月
+送给你和伴侣的一个月免费 Candle Premium。
+选择要发送的 Sparks 数量。
+通过 Candle Premium 享受 2 倍的每日问题！
+邀请 %{count} 对情侣，免费获得一年 Candle Premium！
+配对后使用我的邀请码，即可免费获得一个月 Candle Premium！
+领取今天的免费 Sparks。
+领取你的免费 Sparks
+首次完成测验即可获得100 Sparks。重新测验不会获得Sparks。
+나와 파트너를 위한 Candle Premium 1개월 무료 이용권이에요.
+내 초대 링크로 Candle을 받아 보세요. 먼저 파트너와 연결하고 Candle Premium 1개월을 무료로 받으세요!
+다른 커플이 Candle Premium 1개월 무료를 보냈어요
+오늘 %{dailyQuestionLimit}개 질문 중 %{answeredTodayByUser}개에 답변했습니다.
+이제 Candle Premium이에요!
+초대로 다섯 커플이 함께했어요. Candle Premium을 1년 동안 무료로 드려요.
+퀘스트가 초기화되기 전에 받을 수 있는 스파크가 {{sparks}}개 있어요.
+파트너와 연결한 후 내 코드를 사용하면 Candle Premium 1개월 무료!
+💛 Dernière chance : -50% sur Premium
+💛 Last chance: 50% off Premium
+💛 Letzte Chance: 50 % Rabatt auf Premium
+💛 Ultima chance: 50% di sconto su Premium
+💛 Ultima șansă: 50% reducere la Premium
+💛 Última chance: 50% de desconto no Premium
+💛 Última oportunidad: 50% de descuento en Premium
+💛 Последний шанс: скидка 50% на Premium
+💛 فرصة أخيرة: خصم 50% على Premium
+💛 最后机会：Premium 五折
